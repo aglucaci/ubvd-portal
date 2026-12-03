@@ -1,8 +1,39 @@
 {
   "ambiguity": [],
-  "blood_evidence": null,
+  "blood_evidence": {
+    "any_longitudinal_support": "no",
+    "any_negative_control_checked": "yes",
+    "best_evidence_strength": "moderate",
+    "flagged_fraction": 0.0,
+    "max_coverage_breadth": null,
+    "n_detections": 1,
+    "n_studies": 1,
+    "specimen_types": [
+      "plasma"
+    ]
+  },
   "cluster_siblings": [],
-  "detections": [],
+  "detections": [
+    {
+      "ambiguous_mapping_flag": "no",
+      "contamination_concern": "no",
+      "detection_id": "UBVDD00000018",
+      "detection_method": "hybrid capture enrichment (106-species probe panel); Illumina NovaSeq X",
+      "evidence_strength": "moderate",
+      "genome_coverage_breadth": "",
+      "genome_id": "UBVDG00000019",
+      "longitudinal_support": "no",
+      "mean_depth": "",
+      "negative_control_checked": "yes",
+      "negative_control_result": "unknown",
+      "notes": "Kean, Mayne et al. 2026, J Med Virol 98(8):e71081. 211 pools of 24 UK blood donors each (5,064 donors). Capture-enriched plasma, DNA and RNA. All runs included negative no-template controls; the paper reports their contents only as bacterial and fungal kitome, so the control result is recorded as unknown rather than read as negative. Pooled, so no per-donor coverage exists. BK polyomavirus in one pool, reported at 0.04% alongside PARV4.",
+      "sample_id": "",
+      "sequencing_strategy": "capture_enriched",
+      "source_id": "UBVDS00000003",
+      "specimen_type": "plasma",
+      "supporting_reads": ""
+    }
+  ],
   "host_predictions": [],
   "source": {
     "acquisition_date": "2026-12-03",
@@ -20,10 +51,10 @@
   },
   "summary": {
     "background_class": "not_background",
-    "blood_association_tier": "B0",
-    "blood_detections": 0,
-    "blood_evidence": "none_recorded",
-    "blood_studies": 0,
+    "blood_association_tier": "B3",
+    "blood_detections": 1,
+    "blood_evidence": "moderate",
+    "blood_studies": 1,
     "cluster_id": "UBVDC00000019",
     "cluster_size": 1,
     "common_name": "BK polyomavirus",

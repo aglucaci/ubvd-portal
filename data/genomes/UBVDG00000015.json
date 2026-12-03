@@ -2,14 +2,15 @@
   "ambiguity": [],
   "blood_evidence": {
     "any_longitudinal_support": "no",
-    "any_negative_control_checked": "no",
+    "any_negative_control_checked": "yes",
     "best_evidence_strength": "weak",
     "flagged_fraction": 0.0,
     "max_coverage_breadth": null,
-    "n_detections": 1,
-    "n_studies": 1,
+    "n_detections": 2,
+    "n_studies": 2,
     "specimen_types": [
-      "other_blood_fraction"
+      "other_blood_fraction",
+      "plasma"
     ]
   },
   "cluster_siblings": [],
@@ -32,6 +33,25 @@
       "source_id": "UBVDS00000002",
       "specimen_type": "other_blood_fraction",
       "supporting_reads": ""
+    },
+    {
+      "ambiguous_mapping_flag": "yes",
+      "contamination_concern": "yes",
+      "detection_id": "UBVDD00000020",
+      "detection_method": "hybrid capture enrichment (106-species probe panel); Illumina NovaSeq X",
+      "evidence_strength": "weak",
+      "genome_coverage_breadth": "",
+      "genome_id": "UBVDG00000015",
+      "longitudinal_support": "no",
+      "mean_depth": "",
+      "negative_control_checked": "yes",
+      "negative_control_result": "unknown",
+      "notes": "Kean, Mayne et al. 2026, J Med Virol 98(8):e71081. 211 pools of 24 UK blood donors each (5,064 donors). Capture-enriched plasma, DNA and RNA. All runs included negative no-template controls; the paper reports their contents only as bacterial and fungal kitome, so the control result is recorded as unknown rather than read as negative. Pooled, so no per-donor coverage exists. HHV-6 in 19 of 211 pools, at a prevalence the abstract gives as up to 0.41%. Reported as 'HHV-6a/b' without separating the two species, so this cannot be attributed to HHV-6B alone.",
+      "sample_id": "",
+      "sequencing_strategy": "capture_enriched",
+      "source_id": "UBVDS00000003",
+      "specimen_type": "plasma",
+      "supporting_reads": ""
     }
   ],
   "host_predictions": [],
@@ -52,9 +72,9 @@
   "summary": {
     "background_class": "not_background",
     "blood_association_tier": "B4",
-    "blood_detections": 1,
+    "blood_detections": 2,
     "blood_evidence": "weak",
-    "blood_studies": 1,
+    "blood_studies": 2,
     "cluster_id": "UBVDC00000015",
     "cluster_size": 1,
     "common_name": "Human herpesvirus 6B",

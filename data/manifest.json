@@ -1,8 +1,8 @@
 {
   "database": "Unified Blood Virome Database",
   "environment": {
-    "built_at": "2026-12-03T20:28:33+00:00",
-    "git_commit": "f54957396c4da6258d775bc0378b8649567dc4dc",
+    "built_at": "2026-12-03T20:38:59+00:00",
+    "git_commit": "f0dd698833904997d3966d9d85fd3c8b928579d7",
     "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
     "python_version": "3.13.12",
     "schema_version": "2.1",
@@ -12,80 +12,80 @@
     {
       "bytes": 343823,
       "path": "fasta/ubvd-comprehensive.fna.gz",
-      "sha256": "02f5682424d9ce9be4ecd9374848c1d5240e0213d5c443c151768fed9c84af84"
+      "sha256": "4265214be001387b8ce9f5cfc9081fac3d0a6940463f2b4d60720b0c85161a44"
     },
     {
       "bytes": 343824,
       "path": "fasta/ubvd-representative.fna.gz",
-      "sha256": "40acc475a43e527d8b6b0928b77d484b3670f06d86344dd387ae6b4107e87011"
+      "sha256": "eb78d6baab3d98ad4a71b68ee13a3994cfd3d0ee0c542a436ffbe6327a130d81"
     },
     {
-      "bytes": 1748,
+      "bytes": 2848,
       "path": "provenance.json",
-      "sha256": "1b2c212fbecfb9ba53a121429e399cd81d0fffe31fcee303a8eec7d6dc141512"
+      "sha256": "c988095df7332e37b42deedaf82953f40b53c6cfd2bbd92ba09ea756d47e4725"
     },
     {
       "bytes": 414,
       "path": "tables/acquisition.tsv.gz",
-      "sha256": "1be80d54e56ae0e0c759dc52db44e4ca65e70cc5ec7be6c1a4230d0d9c835f73"
+      "sha256": "ce4cd0f9dddbbba64658baee35143582cd79f1d401d706366bc05a0194511886"
     },
     {
-      "bytes": 1318,
+      "bytes": 2191,
       "path": "tables/blood_detection.tsv.gz",
-      "sha256": "bb1e1e55f54406e765a265cbd551c8b47a40a10bda0a6ec0064a897d969c52d3"
+      "sha256": "b11b1c036d10da801d354fe104db66e4c80a0700fd3eade9a1ea04436b989ba2"
     },
     {
       "bytes": 235,
       "path": "tables/cluster_member.tsv.gz",
-      "sha256": "32aec80303b1931d0b01689f48e03de6179793b56dbb7f580fc46c533f7ec354"
+      "sha256": "3427cdab1c9d00260d9a3691be5574a4ea5c47914da0c2303fdac85536a0512d"
     },
     {
       "bytes": 92,
       "path": "tables/gene.tsv.gz",
-      "sha256": "921af4cb872324523940b47977727f9522e8737d1b9c26aaadb3621daeda5361"
+      "sha256": "e0f5e15ceac0dae0a2a0976d6a5b8ff484ddf302bd38ec10a43ac4a86c680525"
     },
     {
-      "bytes": 3421,
+      "bytes": 3432,
       "path": "tables/genome.tsv.gz",
-      "sha256": "b061b1731a8c9570b2c11279be891e2cb4902474319da157df22277205f80e4a"
+      "sha256": "737af74dcd5b2bb0ace60e4a15b90a780da6976c59896adbccb562e482fd7aca"
     },
     {
       "bytes": 101,
       "path": "tables/host_prediction.tsv.gz",
-      "sha256": "aee63a3e0119b4dcde3ed471b4c1f5e91f96fdbc25f8565fe45cf318c96ac7a7"
+      "sha256": "f04d55c50b207175b5aa4754d908489c949878c5b8ea932ea63d33e8bb9dcc54"
     },
     {
       "bytes": 144,
       "path": "tables/mapping_ambiguity.tsv.gz",
-      "sha256": "752e075fd1efcbce6452fea023c1fdeed8df1d7c6c35e71bff80ba122499ec5a"
+      "sha256": "9f7f6042526e53b7c5dfdf33e8794711d1d6a0b36f79cefac601c4669fb3f1e0"
     },
     {
       "bytes": 423,
       "path": "tables/panel_member.tsv.gz",
-      "sha256": "1d24727b6e4ccb36dac03dd0b7d966d3d2706848714aac1bf4e698070dd85f8d"
+      "sha256": "73923c45684813c2961814793a24b0b952ada9ac7ad58e2f6aa7a5978bd97dc8"
     },
     {
-      "bytes": 606,
+      "bytes": 1010,
       "path": "tables/source_study.tsv.gz",
-      "sha256": "4043673028eab0ee90e50a180dd62064c46adc5d70fba441dbb47a1daa34bfbe"
+      "sha256": "11e525ac9e43fafda92eecbb3966fd7740211641059ba1bdbf0c34e29fa50e3c"
     },
     {
       "bytes": 140,
       "path": "tables/taxonomy_assignment.tsv.gz",
-      "sha256": "190db0fe4efefb284f82119639109f2d4ba119ab9376ce994e1f5c9c334d2aeb"
+      "sha256": "58cbbf0eecec0efac7da3a4b7175c6ba02185c546ee1450587937f3d2479cb1d"
     },
     {
       "bytes": 290,
       "path": "tables/viral_cluster.tsv.gz",
-      "sha256": "b394c4ba3794d69dc2d09d444707a4e615bbe8884a575f02620ddf186bd859fa"
+      "sha256": "35a13b931bd61dc18a8059661e788f93ad0c16f69030c7968fd34a22f3100e9f"
     },
     {
-      "bytes": 196608,
+      "bytes": 200704,
       "path": "ubvd.sqlite",
-      "sha256": "f16ab2a1a2f880cb1a88f899b662f68ec7714fce0ded739ce55e1429aaa8b913"
+      "sha256": "503ea0995597e45154a65a289193cd540744cc441bcc0ab391bd15e297fec17f"
     }
   ],
-  "generated_at": "2026-12-03T20:28:33+00:00",
+  "generated_at": "2026-12-03T20:38:59+00:00",
   "notes": "Prototype build from pinned RefSeq accessions. A technical demonstration of acquisition and publication, not an independently curated release.",
   "panels": [
     {
@@ -105,7 +105,7 @@
   ],
   "record_counts": {
     "acquisition": 1,
-    "blood_detection": 13,
+    "blood_detection": 20,
     "cluster_member": 23,
     "gene": 0,
     "genome": 23,
@@ -113,11 +113,11 @@
     "mapping_ambiguity": 1,
     "panel_member": 46,
     "source_sample": 0,
-    "source_study": 2,
+    "source_study": 3,
     "taxonomy_assignment": 0,
     "viral_cluster": 23
   },
-  "release_version": "0.3.0",
+  "release_version": "0.4.0",
   "schema_version": "2.1",
   "sources": [
     {
@@ -147,6 +147,20 @@
       "source_version": "2017",
       "study_accession": "PMID28328962",
       "title": "The blood DNA virome in 8,000 humans"
+    },
+    {
+      "acquisition_date": NaN,
+      "availability": "public",
+      "curation_notes": "Kean, Mayne et al. 2026, J Med Virol 98(8):e71081. 211 plasma pools of 24 UK blood donors each (5,064 donors), Southern England, August 2022. Hybrid capture with a 106-species probe panel, DNA and RNA with reverse transcription, Illumina NovaSeq X 150 bp paired-end. All runs included negative no-template controls; the paper reports only bacterial and fungal kitome in them and names no virus as a contaminant. Pooling dilutes low-titre viruses, and NHSBT screening removes HBV, HCV and HIV positives before donation reaches the pool, so absence here is not absence in the population.",
+      "data_type": "blood_virome_study",
+      "inclusion_status": "accepted",
+      "publication_doi": "10.1002/jmv.71081",
+      "redistribution": "permitted",
+      "repository": "pubmed",
+      "source_id": "UBVDS00000003",
+      "source_version": "2026",
+      "study_accession": "PMID42515825",
+      "title": "A Snapshot of the UK Blood Donor Plasma Virome: A Retrospective Cross-Sectional Cohort Study"
     }
   ],
   "tables": [

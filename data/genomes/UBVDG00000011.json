@@ -2,14 +2,15 @@
   "ambiguity": [],
   "blood_evidence": {
     "any_longitudinal_support": "no",
-    "any_negative_control_checked": "no",
-    "best_evidence_strength": "flagged",
-    "flagged_fraction": 1.0,
+    "any_negative_control_checked": "yes",
+    "best_evidence_strength": "weak",
+    "flagged_fraction": 0.5,
     "max_coverage_breadth": null,
-    "n_detections": 1,
-    "n_studies": 1,
+    "n_detections": 2,
+    "n_studies": 2,
     "specimen_types": [
-      "other_blood_fraction"
+      "other_blood_fraction",
+      "plasma"
     ]
   },
   "cluster_siblings": [],
@@ -32,6 +33,25 @@
       "source_id": "UBVDS00000002",
       "specimen_type": "other_blood_fraction",
       "supporting_reads": ""
+    },
+    {
+      "ambiguous_mapping_flag": "yes",
+      "contamination_concern": "yes",
+      "detection_id": "UBVDD00000019",
+      "detection_method": "hybrid capture enrichment (106-species probe panel); Illumina NovaSeq X",
+      "evidence_strength": "weak",
+      "genome_coverage_breadth": "",
+      "genome_id": "UBVDG00000011",
+      "longitudinal_support": "no",
+      "mean_depth": "",
+      "negative_control_checked": "yes",
+      "negative_control_result": "unknown",
+      "notes": "Kean, Mayne et al. 2026, J Med Virol 98(8):e71081. 211 pools of 24 UK blood donors each (5,064 donors). Capture-enriched plasma, DNA and RNA. All runs included negative no-template controls; the paper reports their contents only as bacterial and fungal kitome, so the control result is recorded as unknown rather than read as negative. Pooled, so no per-donor coverage exists. Anelloviruses in 89% of pools, at low read count. Thirteen partial sequences above 10% coverage: nine TTV, four TTMDV, no TTMV. Coverage ran 2% to 79% and no complete genome was recovered. Reported for the anellovirus group, so it cannot be attributed to TTV1 alone.",
+      "sample_id": "",
+      "sequencing_strategy": "capture_enriched",
+      "source_id": "UBVDS00000003",
+      "specimen_type": "plasma",
+      "supporting_reads": ""
     }
   ],
   "host_predictions": [],
@@ -51,10 +71,10 @@
   },
   "summary": {
     "background_class": "potential_contaminant",
-    "blood_association_tier": "B5",
-    "blood_detections": 1,
-    "blood_evidence": "flagged",
-    "blood_studies": 1,
+    "blood_association_tier": "B4",
+    "blood_detections": 2,
+    "blood_evidence": "weak",
+    "blood_studies": 2,
     "cluster_id": "UBVDC00000011",
     "cluster_size": 1,
     "common_name": "Torque teno virus 1",
