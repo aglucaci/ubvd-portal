@@ -1,8 +1,8 @@
 {
   "database": "Unified Blood Virome Database",
   "environment": {
-    "built_at": "2026-12-03T20:47:15+00:00",
-    "git_commit": "72c4d850e85f509997ca280940afe19d879aa87e",
+    "built_at": "2026-12-03T21:02:46+00:00",
+    "git_commit": "882656a277e0580951ab9cb8f5b9ba31ddf532ea",
     "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
     "python_version": "3.13.12",
     "schema_version": "2.1",
@@ -12,80 +12,80 @@
     {
       "bytes": 343823,
       "path": "fasta/ubvd-comprehensive.fna.gz",
-      "sha256": "3fd1175f79b6c74da6d43c87a5c0f668d7cabe4abb77513a16a67590a776c6af"
+      "sha256": "be4e01377163dbe9ebac65306b47af42858115f0bd802660e89d655092319a39"
     },
     {
       "bytes": 343824,
       "path": "fasta/ubvd-representative.fna.gz",
-      "sha256": "c0a6c95d146a82d827718a686bca1c332ffb05d926fbb5a1af44351245451d17"
+      "sha256": "6e6f964b58504fb25c4c02747df894a91fd6c873452ef4718c4142990f25da0d"
     },
     {
-      "bytes": 4290,
+      "bytes": 5694,
       "path": "provenance.json",
-      "sha256": "499f549273c204fd9bde15f0fe014c539d340c9ef6d4fa794a8adc389c8e6799"
+      "sha256": "ad6e910c0652babaadc28c84e4315e2cf711350efe0bf6c7209b8fe594950191"
     },
     {
       "bytes": 414,
       "path": "tables/acquisition.tsv.gz",
-      "sha256": "2b76f49328a8bb8143943192dbc4ab64f88ebdc0b350e92ed30a4d9c42df7046"
+      "sha256": "f953136b39cd972c1b78d0da33bef90a6bf6d71db4190f075079e457e56fefcc"
     },
     {
-      "bytes": 2544,
+      "bytes": 3124,
       "path": "tables/blood_detection.tsv.gz",
-      "sha256": "e03556626720b7e9607f6809fed041555fcbe60b1e28122b217ae5f168c0a91e"
+      "sha256": "6f749c2d0a371f32dd37ba3afbf8b1c47838988061ea46c17ba1e7f81e9e2ada"
     },
     {
       "bytes": 235,
       "path": "tables/cluster_member.tsv.gz",
-      "sha256": "c50b0cc6bbfbda6a93948127957524749d5fc16527fc51facc0918bdb600b8b2"
+      "sha256": "c39ce9cf39a24e82f426208369aec5cfc9cab81469b522bfabc864bf04a1d5a8"
     },
     {
       "bytes": 92,
       "path": "tables/gene.tsv.gz",
-      "sha256": "fb0b2c8c3606b27a9be5386f6505e03f85c01f022e605991634e1cf79811bce3"
+      "sha256": "f0a2ee7fd378099dcf851739d564f7dd5bd93c200fe43dbfd84a3332bfe92836"
     },
     {
-      "bytes": 3434,
+      "bytes": 3437,
       "path": "tables/genome.tsv.gz",
-      "sha256": "468073ebf504b6f89a6314a30b995a2f8931f86e00bd7db59726bf5a5b6c6d3a"
+      "sha256": "bd2956638c277855f81927d30cb713aeb4b30c16f8eaf56d9cd1f774ac2faa66"
     },
     {
       "bytes": 101,
       "path": "tables/host_prediction.tsv.gz",
-      "sha256": "98cea258d68f38e6aecd7587d352d3b5bca53190b2b94af9213c9cb0a1e01b3e"
+      "sha256": "9f1a1e392c0b3ed6bde28624a83307b98f3cf9961bed075191bdd208f5f99b61"
     },
     {
       "bytes": 144,
       "path": "tables/mapping_ambiguity.tsv.gz",
-      "sha256": "27ed0d41a84dbb2fda57f1d1c4bd62e5eab196b56da45178aaec0c93d55addba"
+      "sha256": "dcca67807c24ae4b282b1324416fe663dea96cd8bffe6171dd52721daaf56ef9"
     },
     {
       "bytes": 423,
       "path": "tables/panel_member.tsv.gz",
-      "sha256": "a05a30c8c3770844434261f43407e3b45fe529b5f858a81ce75256cd10de45f0"
+      "sha256": "4e50c6acb54f701475e6bbd265f383ea1f0e2a2d315ec3267d5357cd575710ac"
     },
     {
-      "bytes": 1535,
+      "bytes": 2012,
       "path": "tables/source_study.tsv.gz",
-      "sha256": "3216628df234d06e0213b8ebaf5963c35bc1b0f6e669c41cfcf331a5c7b20d26"
+      "sha256": "1f798f5257e6e21d23a456690845838c249627e0c99a9de6d09da0edb4841ba1"
     },
     {
       "bytes": 140,
       "path": "tables/taxonomy_assignment.tsv.gz",
-      "sha256": "afd351dd222c6721cdd16d6992636f1cc6ea20a4aa942a8886671e6c1f80ad7b"
+      "sha256": "e6f4cc97f121204d5f8b3c0024d49e4a1d7f2ff3a8897da54c6a2b6b8e517bcb"
     },
     {
       "bytes": 290,
       "path": "tables/viral_cluster.tsv.gz",
-      "sha256": "2061d639626237cf848e5a48895d0ff332c843df6535dfc0ecf798147dabef1f"
+      "sha256": "886d6ac9315b3ca5e33cc7ecc19933469e290f57ad6a595222b058af35215951"
     },
     {
       "bytes": 204800,
       "path": "ubvd.sqlite",
-      "sha256": "196130e771706419e3e5e090fc27ab1a72cf644c511ba6e12bdfee322208873b"
+      "sha256": "fbd16f02836bc1fc7e93f5f675b57e2f32832aac0318a56643ee889ee8deec21"
     }
   ],
-  "generated_at": "2026-12-03T20:47:15+00:00",
+  "generated_at": "2026-12-03T21:02:46+00:00",
   "notes": "Prototype build from pinned RefSeq accessions. A technical demonstration of acquisition and publication, not an independently curated release.",
   "panels": [
     {
@@ -105,7 +105,7 @@
   ],
   "record_counts": {
     "acquisition": 1,
-    "blood_detection": 21,
+    "blood_detection": 22,
     "cluster_member": 23,
     "gene": 0,
     "genome": 23,
@@ -113,11 +113,11 @@
     "mapping_ambiguity": 1,
     "panel_member": 46,
     "source_sample": 0,
-    "source_study": 4,
+    "source_study": 5,
     "taxonomy_assignment": 0,
     "viral_cluster": 23
   },
-  "release_version": "0.5.0",
+  "release_version": "0.6.0",
   "schema_version": "2.1",
   "sources": [
     {
@@ -175,6 +175,20 @@
       "source_version": "2021",
       "study_accession": "PMID33026130",
       "title": "Detection of dengue, chikungunya, and Zika RNA in blood donors from Southeast Asia"
+    },
+    {
+      "acquisition_date": NaN,
+      "availability": "public",
+      "curation_notes": "Yan et al. 2025, China CDC Weekly 7(11):357-362. Eight border blood stations across 11 cities in Guangxi and Yunnan, screened each June-August: 45,383 samples in 2022 with no positives, and 44,972 in 2023 with nine reactive at the Xishuangbanna central blood station. Confirmation at the National Center for Clinical Laboratories required detection by at least two of five NAT reagents; six of the nine were confirmed, all serotype DENV-1, three genotyped as genotype I (Asian) clustering with Singapore, Malaysian and Thai strains. The paper does not report what the three unconfirmed reactives were. No Zika-positive or chikungunya-positive donation is reported for either year. The paper gives no statement about no-template controls, and it does not say whether screening was individual or minipool, nor what blood fraction was tested.",
+      "data_type": "blood_donor_screening",
+      "inclusion_status": "accepted",
+      "publication_doi": "10.46234/ccdcw2025.058",
+      "redistribution": "permitted",
+      "repository": "pubmed",
+      "source_id": "UBVDS00000005",
+      "source_version": "2025",
+      "study_accession": "PMID40226220",
+      "title": "Two-Year Surveillance of Dengue, Zika, and Chikungunya Viruses Among Chinese Blood Donors - Guangxi and Yunnan PLADs, China, 2022-2023"
     }
   ],
   "tables": [
