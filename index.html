@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UBVD — Unified Blood Virome Database</title>
+<meta name="description" content="Curated viral references, taxonomic annotations and evidence-linked genome records for human blood virome analysis.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/ubvd.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="#/" aria-label="UBVD home">
+      <img class="brand-logo" src="assets/logo.svg" alt="UBVD" width="118" height="40">
+      <small>Unified Blood Virome Database</small>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#/">Catalog</a>
+      <a href="#/clusters">Clusters</a>
+      <a href="#/downloads">Downloads</a>
+      <a href="#/methods">Methods</a>
+      <a href="#/docs">Documentation</a>
+    </nav>
+    <button id="theme-toggle" class="ghost" type="button" aria-label="Switch colour scheme">◐</button>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div id="view" aria-live="polite">
+    <p class="loading">Loading catalog…</p>
+  </div>
+</main>
+
+<footer class="wrap site-footer">
+  <p>
+    A genome's presence in this catalog is a statement about sequence identity.
+    Whether it has been detected in blood, and how strongly that detection is
+    supported, is recorded separately — and <em>no evidence recorded</em> never
+    means <em>absent from blood</em>.
+  </p>
+  <p id="footer-meta" class="muted"></p>
+</footer>
+
+<template id="tpl-home">
+  <section class="hero">
+    <h1>Explore the human blood virome</h1>
+    <p class="lede">
+      Curated viral references, taxonomic annotations and evidence-linked
+      genome records.
+    </p>
+    <dl class="stats" data-stats></dl>
+  </section>
+
+  <section class="controls" aria-label="Search and filters">
+    <div class="search-row">
+      <label class="sr-only" for="q">Search genomes</label>
+      <input id="q" type="search" placeholder="Search name, accession, identifier, family, host…" autocomplete="off" spellcheck="false">
+      <span class="count" data-count></span>
+    </div>
+    <div class="filters" data-filters></div>
+  </section>
+
+  <section>
+    <div class="table-scroll">
+      <table class="catalog">
+        <thead>
+          <tr>
+            <th data-sort="name" scope="col">Genome</th>
+            <th data-sort="molecule_type" scope="col">Type</th>
+            <th data-sort="length" scope="col" class="num">Length</th>
+            <th data-sort="completeness" scope="col" class="num">Completeness</th>
+            <th data-sort="quality_tier" scope="col">Quality</th>
+            <th data-sort="blood_evidence" scope="col">Blood evidence</th>
+            <th data-sort="panels" scope="col">Panels</th>
+          </tr>
+        </thead>
+        <tbody data-rows></tbody>
+      </table>
+    </div>
+    <p class="muted more" data-more hidden></p>
+  </section>
+</template>
+
+<script src="assets/ubvd.js" defer></script>
+</body>
+</html>

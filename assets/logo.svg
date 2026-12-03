@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 90"
+     role="img" aria-label="UBVD">
+  <title>UBVD</title>
+  <rect width="280" height="90" rx="11" fill="#8c1d2f"/>
+  <g fill="none" stroke="#ffffff" stroke-width="11"
+     stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M31.5 20 V53.3 A 16.7 16.7 0 0 0 64.8 53.3 V20"/>
+    <path d="M91.8 20 V70"/>
+    <path d="M91.8 20 H106.6 A 12.5 12.5 0 0 1 106.6 45.0 H91.8"/>
+    <path d="M91.8 45.0 H110.0 A 12.5 12.5 0 0 1 110.0 70 H91.8"/>
+    <path d="M209.9 20 V70"/>
+    <path d="M209.9 20 H223.5 A 25.0 25.0 0 0 1 223.5 70 H209.9"/>
+  </g>
+  <path d="M144.0 14.5 L166.2 77.0 L188.4 14.5 L177.4 14.5 L166.2 46.0 L155.0 14.5 Z" fill="#ffffff"/>
+</svg>

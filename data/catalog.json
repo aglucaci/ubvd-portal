@@ -1,0 +1,162 @@
+{
+  "genomes": [
+    {
+      "background_class": "not_background",
+      "blood_association_tier": "B0",
+      "blood_detections": 0,
+      "blood_evidence": "none_recorded",
+      "blood_studies": 0,
+      "cluster_id": "UBVDC00000001",
+      "cluster_size": 1,
+      "common_name": "Hepatitis B virus",
+      "completeness": 100.0,
+      "contamination_tier": "C0",
+      "curation_note": "Small DNA virus with well-established blood relevance; a natural first reference for a blood virome resource.",
+      "family": "",
+      "gc_content": 48.492,
+      "genome_id": "UBVDG00000001",
+      "genus": "",
+      "host_category": "human",
+      "inclusion_status": "accepted",
+      "is_representative": "yes",
+      "length": 3182.0,
+      "molecule_type": "dna",
+      "name": "Hepatitis B virus",
+      "novelty_status": "established",
+      "original_accession": "NC_003977.2",
+      "original_id": "NC_003977.2",
+      "panels": "comprehensive;representative",
+      "predicted_host": "",
+      "quality_tier": "complete",
+      "realm": "",
+      "repository": "refseq",
+      "sequence_sha256": "d623f10d58d62a7550ebae0437858e92744e218e5a743c2dce31b24d4ac0a56f",
+      "source_id": "UBVDS00000001",
+      "species": "",
+      "topology": "circular"
+    },
+    {
+      "background_class": "not_background",
+      "blood_association_tier": "B0",
+      "blood_detections": 0,
+      "blood_evidence": "none_recorded",
+      "blood_studies": 0,
+      "cluster_id": "UBVDC00000002",
+      "cluster_size": 1,
+      "common_name": "Human parvovirus B19",
+      "completeness": 100.0,
+      "contamination_tier": "C0",
+      "curation_note": "Human DNA viral reference; exercises a second human-infecting lineage.",
+      "family": "",
+      "gc_content": 43.817,
+      "genome_id": "UBVDG00000002",
+      "genus": "",
+      "host_category": "human",
+      "inclusion_status": "accepted",
+      "is_representative": "yes",
+      "length": 5596.0,
+      "molecule_type": "dna",
+      "name": "Human parvovirus B19",
+      "novelty_status": "established",
+      "original_accession": "NC_000883.2",
+      "original_id": "NC_000883.2",
+      "panels": "comprehensive;representative",
+      "predicted_host": "",
+      "quality_tier": "complete",
+      "realm": "",
+      "repository": "refseq",
+      "sequence_sha256": "96f49fca5f38085e638c39d7b4fbd2cfeb943fc85a581e02c92884c4e75bd676",
+      "source_id": "UBVDS00000001",
+      "species": "",
+      "topology": "linear"
+    },
+    {
+      "background_class": "biological_background",
+      "blood_association_tier": "B0",
+      "blood_detections": 0,
+      "blood_evidence": "none_recorded",
+      "blood_studies": 0,
+      "cluster_id": "UBVDC00000003",
+      "cluster_size": 1,
+      "common_name": "Escherichia phage MS2",
+      "completeness": 100.0,
+      "contamination_tier": "C0",
+      "curation_note": "Comparator only. A small RNA bacteriophage included to exercise multiple molecule types and host categories. Its presence here is not evidence that MS2 is part of the human blood virome.",
+      "family": "",
+      "gc_content": 52.115,
+      "genome_id": "UBVDG00000003",
+      "genus": "",
+      "host_category": "bacterial",
+      "inclusion_status": "accepted",
+      "is_representative": "yes",
+      "length": 3569.0,
+      "molecule_type": "rna",
+      "name": "Escherichia phage MS2",
+      "novelty_status": "established",
+      "original_accession": "NC_001417.2",
+      "original_id": "NC_001417.2",
+      "panels": "comprehensive;representative",
+      "predicted_host": "",
+      "quality_tier": "complete",
+      "realm": "",
+      "repository": "refseq",
+      "sequence_sha256": "150b09bd4604f2d91ae9fa56dab08b32062e685636701a0be10115e50f9cc246",
+      "source_id": "UBVDS00000001",
+      "species": "",
+      "topology": "linear"
+    }
+  ],
+  "release": {
+    "facets": {
+      "background_class": [
+        "biological_background",
+        "not_background"
+      ],
+      "blood_association_tier": [
+        "B0"
+      ],
+      "blood_evidence": [
+        "none_recorded"
+      ],
+      "contamination_tier": [
+        "C0"
+      ],
+      "family": [],
+      "host_category": [
+        "bacterial",
+        "human"
+      ],
+      "inclusion_status": [
+        "accepted"
+      ],
+      "molecule_type": [
+        "dna",
+        "rna"
+      ],
+      "novelty_status": [
+        "established"
+      ],
+      "panels": [
+        "comprehensive",
+        "representative"
+      ],
+      "quality_tier": [
+        "complete"
+      ]
+    },
+    "generated_at": "2026-12-03T16:41:41+00:00",
+    "git_commit": "1057bef9ed843b207947a37914ae2d6d3b8c6225",
+    "n_clusters": 3,
+    "n_genomes": 3,
+    "n_panels": 2,
+    "n_with_blood_evidence": 0,
+    "n_without_blood_evidence": 3,
+    "panel_counts": {
+      "comprehensive": 3,
+      "representative": 3
+    },
+    "release_version": "0.1.0",
+    "schema_version": "2.1",
+    "withheld_genomes": 0
+  }
+}

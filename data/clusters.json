@@ -1,0 +1,29 @@
+[
+  {
+    "cluster_id": "UBVDC00000001",
+    "clustering_method": "miuvig_ani95_af85",
+    "coverage_threshold": "85.0",
+    "identity_threshold": "95.0",
+    "lineage_scope": NaN,
+    "n_members": "1",
+    "representative_genome_id": "UBVDG00000001"
+  },
+  {
+    "cluster_id": "UBVDC00000002",
+    "clustering_method": "miuvig_ani95_af85",
+    "coverage_threshold": "85.0",
+    "identity_threshold": "95.0",
+    "lineage_scope": NaN,
+    "n_members": "1",
+    "representative_genome_id": "UBVDG00000002"
+  },
+  {
+    "cluster_id": "UBVDC00000003",
+    "clustering_method": "miuvig_ani95_af85",
+    "coverage_threshold": "85.0",
+    "identity_threshold": "95.0",
+    "lineage_scope": NaN,
+    "n_members": "1",
+    "representative_genome_id": "UBVDG00000003"
+  }
+]

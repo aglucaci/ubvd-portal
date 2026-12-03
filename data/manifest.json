@@ -1,0 +1,154 @@
+{
+  "database": "Unified Blood Virome Database",
+  "environment": {
+    "built_at": "2026-12-03T16:41:41+00:00",
+    "git_commit": "1057bef9ed843b207947a37914ae2d6d3b8c6225",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "python_version": "3.13.12",
+    "schema_version": "2.1",
+    "ubvd_version": "0.1.0"
+  },
+  "files": [
+    {
+      "bytes": 4120,
+      "path": "fasta/ubvd-comprehensive.fna.gz",
+      "sha256": "eb204d1d3e54a55347048aaf7b401e822a58f5f43d0256fcbe0f6dd127d4bc1f"
+    },
+    {
+      "bytes": 4121,
+      "path": "fasta/ubvd-representative.fna.gz",
+      "sha256": "33bda7ad5a05ecc00123675be4193ed1b5d4c6237b9117f6337ffe96236260b0"
+    },
+    {
+      "bytes": 860,
+      "path": "provenance.json",
+      "sha256": "f9a08682c1533efcdca3c85d8386c0ac8d4f6f8d181f4fdca2a01c3fe2a09eb3"
+    },
+    {
+      "bytes": 337,
+      "path": "tables/acquisition.tsv.gz",
+      "sha256": "e27d2df8cbbf4ee9039dd5b1e9832ea920e83185e0696d471b2fc5aa5808c1bf"
+    },
+    {
+      "bytes": 200,
+      "path": "tables/blood_detection.tsv.gz",
+      "sha256": "cb7ac8b54bd53b62c8782a153efcca753aae2b6a386089123cdebb1b4da3f735"
+    },
+    {
+      "bytes": 138,
+      "path": "tables/cluster_member.tsv.gz",
+      "sha256": "522172887cce52a81c3f85ecf636bdd92de06ad9ce7248252141897a48a0ac36"
+    },
+    {
+      "bytes": 92,
+      "path": "tables/gene.tsv.gz",
+      "sha256": "5708d3feb04d94e70efa2faa83f9a66039bbef7ebfc34e738a439fd330a3fb78"
+    },
+    {
+      "bytes": 875,
+      "path": "tables/genome.tsv.gz",
+      "sha256": "5e9a3d3b9d996855f12498fe235340e0cf88eeb177d8b3c7e567e1032d713d0b"
+    },
+    {
+      "bytes": 101,
+      "path": "tables/host_prediction.tsv.gz",
+      "sha256": "de2458772115a3b7a150cf19489e7cc9f7eb5279d44a2b109205812b279aa8c2"
+    },
+    {
+      "bytes": 99,
+      "path": "tables/mapping_ambiguity.tsv.gz",
+      "sha256": "915a0e7c8566b2cf5c1f73ab9e881c48559a0a1490a20a435f4803b542a4511c"
+    },
+    {
+      "bytes": 219,
+      "path": "tables/panel_member.tsv.gz",
+      "sha256": "a0abe7a4d58a5933422d53e75d3fc648ca39ae43c1c19a0807d3d0f306b4b589"
+    },
+    {
+      "bytes": 278,
+      "path": "tables/source_study.tsv.gz",
+      "sha256": "f1457a7d482d533d8e61e35ed0f4f87303ad72e7e94f8aba362337d921ae5282"
+    },
+    {
+      "bytes": 140,
+      "path": "tables/taxonomy_assignment.tsv.gz",
+      "sha256": "ddc51b0890ca6c4820dae9cec33cf498855573df4dd2cee89bff74b6c115e108"
+    },
+    {
+      "bytes": 186,
+      "path": "tables/viral_cluster.tsv.gz",
+      "sha256": "3e6de39bdad8374dddf8cffb6c90fd7e90c5710811974c827d0121c1d1e18be5"
+    },
+    {
+      "bytes": 167936,
+      "path": "ubvd.sqlite",
+      "sha256": "bdde5de8f6551f7e0e386f23ee3699b33541418ae55534ebb11b2b960bb4e320"
+    }
+  ],
+  "generated_at": "2026-12-03T16:41:41+00:00",
+  "notes": "Prototype build from pinned RefSeq accessions. A technical demonstration of acquisition and publication, not an independently curated release.",
+  "panels": [
+    {
+      "description": "Every accepted genome, including strain-level diversity and novel sequences. For higher-resolution and exploratory mapping; read assignment within a species may be ambiguous",
+      "n_clusters": "3",
+      "n_genomes": "3",
+      "panel": "comprehensive",
+      "total_bases": "12347"
+    },
+    {
+      "description": "Non-redundant representative genomes, one or a few per lineage. The default reference for routine blood virome detection and profiling",
+      "n_clusters": "3",
+      "n_genomes": "3",
+      "panel": "representative",
+      "total_bases": "12347"
+    }
+  ],
+  "record_counts": {
+    "acquisition": 1,
+    "blood_detection": 0,
+    "cluster_member": 3,
+    "gene": 0,
+    "genome": 3,
+    "host_prediction": 0,
+    "mapping_ambiguity": 0,
+    "panel_member": 6,
+    "source_sample": 0,
+    "source_study": 1,
+    "taxonomy_assignment": 0,
+    "viral_cluster": 3
+  },
+  "release_version": "0.1.0",
+  "schema_version": "2.1",
+  "sources": [
+    {
+      "acquisition_date": "2026-12-03",
+      "availability": "public",
+      "curation_notes": "Pinned NCBI RefSeq accessions listed in data/seed_accessions.csv.",
+      "data_type": "reference_genome",
+      "inclusion_status": "accepted",
+      "publication_doi": NaN,
+      "redistribution": "permitted",
+      "repository": "refseq",
+      "source_id": "UBVDS00000001",
+      "source_version": "pinned_accessions",
+      "study_accession": NaN,
+      "title": "UBVD prototype seed: pinned RefSeq viral references"
+    }
+  ],
+  "tables": [
+    "acquisition",
+    "blood_detection",
+    "cluster_member",
+    "gene",
+    "genome",
+    "host_prediction",
+    "mapping_ambiguity",
+    "panel_member",
+    "source_sample",
+    "source_study",
+    "taxonomy_assignment",
+    "viral_cluster"
+  ],
+  "ubvd_version": "0.1.0",
+  "withheld_genomes": []
+}
