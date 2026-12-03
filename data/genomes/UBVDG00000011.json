@@ -1,8 +1,39 @@
 {
   "ambiguity": [],
-  "blood_evidence": null,
+  "blood_evidence": {
+    "any_longitudinal_support": "no",
+    "any_negative_control_checked": "no",
+    "best_evidence_strength": "flagged",
+    "flagged_fraction": 1.0,
+    "max_coverage_breadth": null,
+    "n_detections": 1,
+    "n_studies": 1,
+    "specimen_types": [
+      "other_blood_fraction"
+    ]
+  },
   "cluster_siblings": [],
-  "detections": [],
+  "detections": [
+    {
+      "ambiguous_mapping_flag": "yes",
+      "contamination_concern": "yes",
+      "detection_id": "UBVDD00000003",
+      "detection_method": "whole-genome shotgun sequencing; blastn against RefSeq viral genomes",
+      "evidence_strength": "flagged",
+      "genome_coverage_breadth": "",
+      "genome_id": "UBVDG00000011",
+      "longitudinal_support": "no",
+      "mean_depth": "",
+      "negative_control_checked": "unknown",
+      "negative_control_result": "unknown",
+      "notes": "Moustafa et al. 2017, PLoS Pathog 13(3):e1006292, n=8,240. Specimen recorded as other_blood_fraction because the paper says only 'blood' and never names the fraction. Reported as 'anellovirus (TTV and TTV-like mini virus)' in 734 individuals (8.91%). The paper does not separate TTV from TLMV, so this row cannot be attributed to TTV1 alone; mapping marked ambiguous for that reason.",
+      "sample_id": "",
+      "sequencing_strategy": "dna_shotgun",
+      "source_id": "UBVDS00000002",
+      "specimen_type": "other_blood_fraction",
+      "supporting_reads": ""
+    }
+  ],
   "host_predictions": [],
   "source": {
     "acquisition_date": "2026-12-03",
@@ -19,16 +50,16 @@
     "title": "UBVD prototype seed: pinned RefSeq viral references"
   },
   "summary": {
-    "background_class": "not_background",
-    "blood_association_tier": "B0",
-    "blood_detections": 0,
-    "blood_evidence": "none_recorded",
-    "blood_studies": 0,
+    "background_class": "potential_contaminant",
+    "blood_association_tier": "B5",
+    "blood_detections": 1,
+    "blood_evidence": "flagged",
+    "blood_studies": 1,
     "cluster_id": "UBVDC00000011",
     "cluster_size": 1,
     "common_name": "Torque teno virus 1",
     "completeness": 100.0,
-    "contamination_tier": "C0",
+    "contamination_tier": "C1",
     "curation_note": "Commensal. Anellovirus found in the blood of most healthy adults with no established disease association; total anellovirus load tracks immune status.",
     "family": "",
     "gc_content": 49.091,

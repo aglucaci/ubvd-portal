@@ -29,9 +29,17 @@ in the blood of healthy people, and two bacteriophages carried as background
 controls. Each record's curation note says which of those it is and why it
 is here.
 
-It is a reference panel, not a survey: **no blood detection evidence has been
-curated into it yet**, so every genome sits at blood-association tier B0.
-B0 means nobody has assessed it, never that the virus is absent from blood. `data/site.json` records the build time and the
+Thirteen blood detections are curated into it, all from one study: Moustafa
+et al. 2017, *PLoS Pathog* 13(3):e1006292, the blood DNA virome of 8,240
+people. The counts are the paper's own; the per-detection coverage, depth and
+read fields are empty because the paper does not report them that way.
+
+That study reports no blank controls, so every detection from it is capped at
+**weak** — one study, uncontrolled, is tier B4. The remaining ten genomes are
+**B0**, which means nobody has assessed them, never that the virus is absent
+from blood. Human pegivirus 1 is B0 for a specific reason worth knowing: the
+study sequenced DNA only, so an RNA virus was outside what it could have
+found. `data/site.json` records the build time and the
 release it was made from; `data/manifest.json` is the release manifest
 verbatim.
 

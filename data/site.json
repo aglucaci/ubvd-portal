@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-03T20:13:59+00:00",
+  "built_at": "2026-12-03T20:28:33+00:00",
   "downloads": [
     {
       "bytes": 343823,
@@ -26,9 +26,10 @@
   ],
   "notes": "Prototype build from pinned RefSeq accessions. A technical demonstration of acquisition and publication, not an independently curated release.",
   "release_url": "",
-  "release_version": "0.2.0",
+  "release_version": "0.3.0",
   "repository_url": "",
   "tables": [
+    "blood_detection",
     "cluster_member",
     "genome",
     "mapping_ambiguity",

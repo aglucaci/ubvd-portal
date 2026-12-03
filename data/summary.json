@@ -2,16 +2,22 @@
   "facets": {
     "background_class": [
       "biological_background",
-      "not_background"
+      "not_background",
+      "potential_contaminant"
     ],
     "blood_association_tier": [
-      "B0"
+      "B0",
+      "B4",
+      "B5"
     ],
     "blood_evidence": [
-      "none_recorded"
+      "flagged",
+      "none_recorded",
+      "weak"
     ],
     "contamination_tier": [
-      "C0"
+      "C0",
+      "C1"
     ],
     "family": [],
     "host_category": [
@@ -36,18 +42,18 @@
       "complete"
     ]
   },
-  "generated_at": "2026-12-03T20:13:59+00:00",
-  "git_commit": "408611bdd6b70986f07847fa039c4c2d329a914a",
+  "generated_at": "2026-12-03T20:28:33+00:00",
+  "git_commit": "f54957396c4da6258d775bc0378b8649567dc4dc",
   "n_clusters": 23,
   "n_genomes": 23,
   "n_panels": 2,
-  "n_with_blood_evidence": 0,
-  "n_without_blood_evidence": 23,
+  "n_with_blood_evidence": 13,
+  "n_without_blood_evidence": 10,
   "panel_counts": {
     "comprehensive": 23,
     "representative": 23
   },
-  "release_version": "0.2.0",
+  "release_version": "0.3.0",
   "schema_version": "2.1",
   "withheld_genomes": 0
 }

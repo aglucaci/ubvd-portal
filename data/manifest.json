@@ -1,8 +1,8 @@
 {
   "database": "Unified Blood Virome Database",
   "environment": {
-    "built_at": "2026-12-03T20:13:59+00:00",
-    "git_commit": "408611bdd6b70986f07847fa039c4c2d329a914a",
+    "built_at": "2026-12-03T20:28:33+00:00",
+    "git_commit": "f54957396c4da6258d775bc0378b8649567dc4dc",
     "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
     "python_version": "3.13.12",
     "schema_version": "2.1",
@@ -12,80 +12,80 @@
     {
       "bytes": 343823,
       "path": "fasta/ubvd-comprehensive.fna.gz",
-      "sha256": "28d9b98f9708ed950e16bb56cdadc89cd9be6646da17ae027bb8d186df8f8acc"
+      "sha256": "02f5682424d9ce9be4ecd9374848c1d5240e0213d5c443c151768fed9c84af84"
     },
     {
       "bytes": 343824,
       "path": "fasta/ubvd-representative.fna.gz",
-      "sha256": "3e9ad9feefe88bce04fd2e9a6088ab927bb985619d68ed99110ff5b3e6c36317"
+      "sha256": "40acc475a43e527d8b6b0928b77d484b3670f06d86344dd387ae6b4107e87011"
     },
     {
-      "bytes": 860,
+      "bytes": 1748,
       "path": "provenance.json",
-      "sha256": "f5019f3058675fa7d0c09281fbb63b3df02159a702f883b54a436de7598be34a"
+      "sha256": "1b2c212fbecfb9ba53a121429e399cd81d0fffe31fcee303a8eec7d6dc141512"
     },
     {
       "bytes": 414,
       "path": "tables/acquisition.tsv.gz",
-      "sha256": "201e7c05404331df2b051af4546483c5b5631777d3d93b9663d4548c5f19f638"
+      "sha256": "1be80d54e56ae0e0c759dc52db44e4ca65e70cc5ec7be6c1a4230d0d9c835f73"
     },
     {
-      "bytes": 200,
+      "bytes": 1318,
       "path": "tables/blood_detection.tsv.gz",
-      "sha256": "bbfc592530597910a4d43d2e226f8c765f87e7d6ca3e97a9d763c06cd4fc6ec5"
+      "sha256": "bb1e1e55f54406e765a265cbd551c8b47a40a10bda0a6ec0064a897d969c52d3"
     },
     {
       "bytes": 235,
       "path": "tables/cluster_member.tsv.gz",
-      "sha256": "66f9a7d6c9aed4e9759b50679e31784c08da80d559f3c0186f7c4f2445a279dd"
+      "sha256": "32aec80303b1931d0b01689f48e03de6179793b56dbb7f580fc46c533f7ec354"
     },
     {
       "bytes": 92,
       "path": "tables/gene.tsv.gz",
-      "sha256": "6ee6709666ad7562e3894c7771ee88bfc8c8d368f346911846f65287d87c88c2"
+      "sha256": "921af4cb872324523940b47977727f9522e8737d1b9c26aaadb3621daeda5361"
     },
     {
-      "bytes": 3396,
+      "bytes": 3421,
       "path": "tables/genome.tsv.gz",
-      "sha256": "b6da8b5a1feabffba442333e5918be61df9fb60136f6c7742f9128f677b3f6a4"
+      "sha256": "b061b1731a8c9570b2c11279be891e2cb4902474319da157df22277205f80e4a"
     },
     {
       "bytes": 101,
       "path": "tables/host_prediction.tsv.gz",
-      "sha256": "e05e1a74675ea181b40c77ffa1ff1d511f9516ac77e7b8484b53712d334ac2c7"
+      "sha256": "aee63a3e0119b4dcde3ed471b4c1f5e91f96fdbc25f8565fe45cf318c96ac7a7"
     },
     {
       "bytes": 144,
       "path": "tables/mapping_ambiguity.tsv.gz",
-      "sha256": "abfaf4a66bfca7f6eaf44192402ed61cf4d78668c3246bfb88d11d60dfd17fdb"
+      "sha256": "752e075fd1efcbce6452fea023c1fdeed8df1d7c6c35e71bff80ba122499ec5a"
     },
     {
       "bytes": 423,
       "path": "tables/panel_member.tsv.gz",
-      "sha256": "7fe48909113f83f5a413692d24528f64998a481a7a57bd3b9664f1543b8ddd85"
+      "sha256": "1d24727b6e4ccb36dac03dd0b7d966d3d2706848714aac1bf4e698070dd85f8d"
     },
     {
-      "bytes": 278,
+      "bytes": 606,
       "path": "tables/source_study.tsv.gz",
-      "sha256": "186b09f8deefc74da942ebb7682ef0a27f6bad615f1c7aeaf90af347743643d7"
+      "sha256": "4043673028eab0ee90e50a180dd62064c46adc5d70fba441dbb47a1daa34bfbe"
     },
     {
       "bytes": 140,
       "path": "tables/taxonomy_assignment.tsv.gz",
-      "sha256": "f6b5d93220bcec33e4784c5c5da5abe64a9743030045d72b7fce2109ddd70494"
+      "sha256": "190db0fe4efefb284f82119639109f2d4ba119ab9376ce994e1f5c9c334d2aeb"
     },
     {
       "bytes": 290,
       "path": "tables/viral_cluster.tsv.gz",
-      "sha256": "ea5c2a1393fb051bf95630192d53339dd0d285d124f906f2e544c77cbc4fa5b1"
+      "sha256": "b394c4ba3794d69dc2d09d444707a4e615bbe8884a575f02620ddf186bd859fa"
     },
     {
-      "bytes": 188416,
+      "bytes": 196608,
       "path": "ubvd.sqlite",
-      "sha256": "2d4d31dd29ed7cd3199cbeddd53ab8f14c204dcb8d10999237ad6f19acea4435"
+      "sha256": "f16ab2a1a2f880cb1a88f899b662f68ec7714fce0ded739ce55e1429aaa8b913"
     }
   ],
-  "generated_at": "2026-12-03T20:13:59+00:00",
+  "generated_at": "2026-12-03T20:28:33+00:00",
   "notes": "Prototype build from pinned RefSeq accessions. A technical demonstration of acquisition and publication, not an independently curated release.",
   "panels": [
     {
@@ -105,7 +105,7 @@
   ],
   "record_counts": {
     "acquisition": 1,
-    "blood_detection": 0,
+    "blood_detection": 13,
     "cluster_member": 23,
     "gene": 0,
     "genome": 23,
@@ -113,11 +113,11 @@
     "mapping_ambiguity": 1,
     "panel_member": 46,
     "source_sample": 0,
-    "source_study": 1,
+    "source_study": 2,
     "taxonomy_assignment": 0,
     "viral_cluster": 23
   },
-  "release_version": "0.2.0",
+  "release_version": "0.3.0",
   "schema_version": "2.1",
   "sources": [
     {
@@ -133,6 +133,20 @@
       "source_version": "pinned_accessions",
       "study_accession": NaN,
       "title": "UBVD prototype seed: pinned RefSeq viral references"
+    },
+    {
+      "acquisition_date": NaN,
+      "availability": "public",
+      "curation_notes": "Moustafa et al. 2017, PLoS Pathog 13(3):e1006292. Whole-genome shotgun DNA sequencing of blood from 8,240 individuals, none recruited for infectious disease. Illumina HiSeqX, 150 bp paired-end, no viral enrichment. Reports no blank or negative controls, which caps every detection curated from it at weak. DNA only, so the RNA blood virome -- human pegivirus 1 above all -- is outside what this study could have found.",
+      "data_type": "blood_virome_study",
+      "inclusion_status": "accepted",
+      "publication_doi": "10.1371/journal.ppat.1006292",
+      "redistribution": "permitted",
+      "repository": "pubmed",
+      "source_id": "UBVDS00000002",
+      "source_version": "2017",
+      "study_accession": "PMID28328962",
+      "title": "The blood DNA virome in 8,000 humans"
     }
   ],
   "tables": [
