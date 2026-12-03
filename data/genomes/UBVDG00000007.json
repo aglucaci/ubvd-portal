@@ -29,7 +29,7 @@
       "notes": "MMWR, 'Update: Detection of West Nile Virus in Blood Donations - United States, 2003', posted 2003-09-18. About 2.5 million donations screened from late June to mid-September 2003; 1,285 initially reactive and 601 (0.02%) classed as presumptive viremic donations. The report's own term is PRESUMPTIVE viremic, defined on NAT reactivity alone, so no validated grade is asserted here even though individual donors were followed and seroconverted: one at 30 days was ID-NAT nonreactive but IgM and IgG positive, and a Nebraska donor's convalescent serum at 45 days contained antibody absent from the index sample. Of 333 viremic donors with demographic data, 296 (89%) stayed asymptomatic, 35 (11%) developed West Nile fever and two developed meningoencephalitis; two transfusion-associated transmissions were identified. longitudinal_support is 'yes' for those documented follow-up samples. The report states nothing about no-template controls, so the control fields stay unknown and the detection is capped below strong. The donation material is not named beyond 'donation samples', so the specimen is the unspecified blood category.",
       "sample_id": "",
       "sequencing_strategy": "amplicon",
-      "source_id": "UBVDS00000007",
+      "source_id": "UBVDS00009006",
       "specimen_type": "other_blood_fraction",
       "supporting_reads": ""
     }

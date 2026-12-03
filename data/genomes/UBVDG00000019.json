@@ -30,7 +30,7 @@
       "notes": "Kean, Mayne et al. 2026, J Med Virol 98(8):e71081. 211 pools of 24 UK blood donors each (5,064 donors). Capture-enriched plasma, DNA and RNA. All runs included negative no-template controls; the paper reports their contents only as bacterial and fungal kitome, so the control result is recorded as unknown rather than read as negative. Pooled, so no per-donor coverage exists. BK polyomavirus in one pool, reported at 0.04% alongside PARV4.",
       "sample_id": "",
       "sequencing_strategy": "capture_enriched",
-      "source_id": "UBVDS00000003",
+      "source_id": "UBVDS00009002",
       "specimen_type": "plasma",
       "supporting_reads": ""
     },
@@ -49,7 +49,7 @@
       "notes": "Haghighi et al. 2019, Braz J Infect Dis 23(1):22-26. 250 healthy blood donors in Shiraz, Iran, 2017, PBMCs separated on Ficoll-Paque. A no-template control was run and the paper reports that none of the negative controls amplified, and a beta-actin PCR on every sample excluded inhibition - the first curated study to report a negative control result rather than leaving it unstated. No PCR product was sequenced, so species assignment rests on the specificity of the inner primers. BK polyomavirus DNA in 66 of 250 donors (26.4%), at 146 to 34,514 copies per million cells. The Discussion gives 24.6% against the Results' 26.4%, and sex-stratified counts in the text sum to 65; the Results figure is the one recorded. Eleven donors carried both BK and JC polyomavirus.",
       "sample_id": "",
       "sequencing_strategy": "amplicon",
-      "source_id": "UBVDS00000006",
+      "source_id": "UBVDS00009005",
       "specimen_type": "pbmc",
       "supporting_reads": ""
     }

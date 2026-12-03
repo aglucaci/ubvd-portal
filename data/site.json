@@ -1,15 +1,15 @@
 {
-  "built_at": "2026-12-03T22:17:26+00:00",
+  "built_at": "2026-12-03T22:49:51+00:00",
   "downloads": [
     {
-      "bytes": 343823,
+      "bytes": 358469,
       "hosted": true,
       "href": "data/ubvd-comprehensive.fna.gz",
       "name": "ubvd-comprehensive.fna.gz",
       "panel": "comprehensive"
     },
     {
-      "bytes": 343824,
+      "bytes": 358469,
       "hosted": true,
       "href": "data/ubvd-representative.fna.gz",
       "name": "ubvd-representative.fna.gz",
@@ -17,7 +17,7 @@
     },
     {
       "alias_of": "ubvd-representative.fna.gz",
-      "bytes": 343824,
+      "bytes": 358469,
       "hosted": true,
       "href": "data/references.fasta.gz",
       "name": "references.fasta.gz",
@@ -26,7 +26,7 @@
   ],
   "notes": "Prototype build from pinned RefSeq accessions. A technical demonstration of acquisition and publication, not an independently curated release.",
   "release_url": "",
-  "release_version": "0.8.0",
+  "release_version": "0.8.1",
   "repository_url": "",
   "tables": [
     "blood_detection",

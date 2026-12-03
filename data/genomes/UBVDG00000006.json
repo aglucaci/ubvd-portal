@@ -29,7 +29,7 @@
       "notes": "Moustafa et al. 2017, PLoS Pathog 13(3):e1006292, n=8,240. Specimen recorded as other_blood_fraction because the paper says only 'blood' and never names the fraction. HTLV-2 in 20 of the 22 HTLV-1/2 positives (90%); the combined rate is 0.27%.",
       "sample_id": "",
       "sequencing_strategy": "dna_shotgun",
-      "source_id": "UBVDS00000002",
+      "source_id": "UBVDS00009001",
       "specimen_type": "other_blood_fraction",
       "supporting_reads": ""
     }

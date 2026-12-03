@@ -29,7 +29,7 @@
       "notes": "Yan et al. 2025, China CDC Weekly 7(11):357-362. Six confirmed dengue-viraemic donors among 44,972 screened in Guangxi and Yunnan in 2023, a rate of 1.33 per 10,000; all six were serotype DENV-1 and three were genotype I (Asian). Graded 'validated' by the curator rather than derived: confirmation rests on at least two independent NAT reagents plus serotype-specific RT-PCR, NS1 antigen was positive in two donors, and donor 2308 seroconverted to DENV IgG/IgM at three months with NAT and NS1 by then negative - the paper calls this definitive evidence of prior infection. That is clinical confirmation rather than sequencing alone, which is what this grade means and what the derivation cannot reach. The screen still records a contamination concern alongside it, because the paper states nothing about no-template controls. longitudinal_support is 'yes' on the strength of the three-month follow-up of donor 2308. The paper describes the material only as blood donor samples and never names the fraction, so specimen_type is the unspecified blood category. Detection is targeted NAT, not sequencing, so there is no coverage or depth and sequencing_strategy is 'amplicon' for want of a closer term.",
       "sample_id": "",
       "sequencing_strategy": "amplicon",
-      "source_id": "UBVDS00000005",
+      "source_id": "UBVDS00009004",
       "specimen_type": "other_blood_fraction",
       "supporting_reads": ""
     }

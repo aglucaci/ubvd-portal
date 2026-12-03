@@ -29,7 +29,7 @@
       "notes": "Li et al. 2026, Commun Biol 9:958. Curated from the study's CLINICAL measurements only, not from its metagenomics: HIV-1 RNA was quantified in 203 people living with HIV on antiretroviral therapy, of whom 41 had detectable virus and 162 (79.8%) were fully suppressed. That is quantified viral nucleic acid in blood under clinical diagnosis, which is why the row exists; the paper's pooled virome libraries report relative abundance within a pool rather than per-person prevalence and contain several unreconciled figures, so none of them are curated. Plasma is recorded because HIV-1 RNA load is a plasma measurement by the nature of the assay, though the paper does not name the fraction in the text read. No control statement covers the viral load testing, so the control fields stay unknown.",
       "sample_id": "",
       "sequencing_strategy": "amplicon",
-      "source_id": "UBVDS00000008",
+      "source_id": "UBVDS00009007",
       "specimen_type": "plasma",
       "supporting_reads": ""
     }

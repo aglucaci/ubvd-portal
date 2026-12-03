@@ -39,7 +39,7 @@
       "notes": "Moustafa et al. 2017, PLoS Pathog 13(3):e1006292, n=8,240. Specimen recorded as other_blood_fraction because the paper says only 'blood' and never names the fraction. HCV in 1 individual (0.01%), with 18 supporting reads.",
       "sample_id": "",
       "sequencing_strategy": "dna_shotgun",
-      "source_id": "UBVDS00000002",
+      "source_id": "UBVDS00009001",
       "specimen_type": "other_blood_fraction",
       "supporting_reads": ""
     },
@@ -58,7 +58,7 @@
       "notes": "Kean, Mayne et al. 2026, J Med Virol 98(8):e71081. 211 pools of 24 UK blood donors each (5,064 donors). Capture-enriched plasma, DNA and RNA. All runs included negative no-template controls; the paper reports their contents only as bacterial and fungal kitome, so the control result is recorded as unknown rather than read as negative. Pooled, so no per-donor coverage exists. Hepatitis C virus in one pool, genotype 1a, about 0.04% of donors. The authors note that NHSBT nucleic-acid screening would likely have excluded it, so this is a screening escape rather than a prevalence.",
       "sample_id": "",
       "sequencing_strategy": "capture_enriched",
-      "source_id": "UBVDS00000003",
+      "source_id": "UBVDS00009002",
       "specimen_type": "plasma",
       "supporting_reads": ""
     }

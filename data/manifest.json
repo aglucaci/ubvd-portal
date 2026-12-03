@@ -1,8 +1,8 @@
 {
   "database": "Unified Blood Virome Database",
   "environment": {
-    "built_at": "2026-12-03T22:17:26+00:00",
-    "git_commit": "c8c500ac9c9c43821f98f241782ddc8057d8f36d",
+    "built_at": "2026-12-03T22:49:51+00:00",
+    "git_commit": "674981edd29faec5039f86852b061dc77846f784",
     "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
     "python_version": "3.13.12",
     "schema_version": "2.1",
@@ -10,82 +10,82 @@
   },
   "files": [
     {
-      "bytes": 343823,
+      "bytes": 358469,
       "path": "fasta/ubvd-comprehensive.fna.gz",
-      "sha256": "843db3933fe3951b7a01177bb367dbad7eb26a6c3d791f0ff40757c4289383c7"
+      "sha256": "e6f4805a7efd0b5acb36624def6531f5cae26aedfd8e9d48b2ca845ebe54ef48"
     },
     {
-      "bytes": 343824,
+      "bytes": 358469,
       "path": "fasta/ubvd-representative.fna.gz",
-      "sha256": "e3f5692c209450fdbf902acb8fff2b09d83fa783e45a728f5127edbaba8b16ad"
+      "sha256": "e6f4805a7efd0b5acb36624def6531f5cae26aedfd8e9d48b2ca845ebe54ef48"
     },
     {
       "bytes": 11460,
       "path": "provenance.json",
-      "sha256": "4cb94eaf812221d1aa3028cee3ec83cab93b6f1a834561efe7e54156a319a09c"
+      "sha256": "11deda6fcb85f882fcff05b6ea1faf7742e0ba35d45e2d69493990a4295af9fe"
     },
     {
       "bytes": 414,
       "path": "tables/acquisition.tsv.gz",
-      "sha256": "45d3211fb2a7de084313987f5cd8f5a00214a820afc4852f783027604399e399"
+      "sha256": "817d524a0ebaf91c62adb7fc6d1b42a1c6fd652ca8c5da169557de603d7c862a"
     },
     {
-      "bytes": 5091,
+      "bytes": 5092,
       "path": "tables/blood_detection.tsv.gz",
-      "sha256": "388c190fe0f0b6300c6b665fa535860cde30c90fad10ababf46cfc897105dd0b"
+      "sha256": "7f034ff42bfd8efdbaea9d710b073f78cfe34e4e4e1959f7e0547c24ba2952b4"
     },
     {
       "bytes": 235,
       "path": "tables/cluster_member.tsv.gz",
-      "sha256": "203d7544e8673b046f100968fb579079d44593e4f22b677a2536af5e78f1950f"
+      "sha256": "5b4e1b2696d49e64b90b85edf9da7bead688520a6d78b056b55b6e34118bef1b"
     },
     {
       "bytes": 92,
       "path": "tables/gene.tsv.gz",
-      "sha256": "1bac4504cfd6e340715dca4fc9dacb1e72c6a91a1475655ec24ec26a2324afb2"
+      "sha256": "501f6bcda70428c9d2b28fc471a9abbd1b4a5d1353d06bc695acb8ccbaf0bd38"
     },
     {
       "bytes": 3433,
       "path": "tables/genome.tsv.gz",
-      "sha256": "caf4c57b3065f281c338a1b1aa33ab6a37cf13cce7a0002b9b188f43a8b4d448"
+      "sha256": "8fbff0635df9a7b37e5d09ce03e7878317ef4ae3f34dab5b6289b44ddffaa6f4"
     },
     {
       "bytes": 101,
       "path": "tables/host_prediction.tsv.gz",
-      "sha256": "19e383102eff1983ea1a9bde4ea9724c0a27042f4951f52b8fb03a220f96d2f8"
+      "sha256": "53a0eeb28c4eb60e51701a921b1bc164e8424301db23b3bb455cd5b0f000e071"
     },
     {
       "bytes": 144,
       "path": "tables/mapping_ambiguity.tsv.gz",
-      "sha256": "55387ccedb9877228c67cc83eb6bcfb04bb771ce1b2e7714551c60b709d047f0"
+      "sha256": "9e563bf807b962b876deddd8dcd6b514ff7b6b918ec94c6262b9e18eb9a6216e"
     },
     {
       "bytes": 423,
       "path": "tables/panel_member.tsv.gz",
-      "sha256": "d19634be7bff8efe403cf451886348a3cd5a9e43faaa4567edf4ca86ec4963a7"
+      "sha256": "2251b2135ff0af0a704e417491e54eacf64caa1cb4b985f1df0449a5b647b99f"
     },
     {
-      "bytes": 4056,
+      "bytes": 4058,
       "path": "tables/source_study.tsv.gz",
-      "sha256": "ffed29e44f768d53e8fbe03ae76fabe43f8be9cfb652a97bdbdb4b3addb13361"
+      "sha256": "82844f736c17f7b20596eee44b9d697cbe01c5bbf393d20a24b0632b76f7f40c"
     },
     {
       "bytes": 140,
       "path": "tables/taxonomy_assignment.tsv.gz",
-      "sha256": "4106cc0e596fc53e6342320c2d6142d6f284387fc6d048aa58abcda47a7d3351"
+      "sha256": "5fd93e618571cfa324910f5e62036ee6c480045fffad84ec4b9603c23462ec83"
     },
     {
       "bytes": 290,
       "path": "tables/viral_cluster.tsv.gz",
-      "sha256": "2c301539f3565aaece4f2ec1884236d0d27e534dd3d7430d95a80fe91b6a033a"
+      "sha256": "af80d9ebece7f0c96921f9666decdef2dd96448adcb4092ca2cebce6a57acb62"
     },
     {
       "bytes": 225280,
       "path": "ubvd.sqlite",
-      "sha256": "4fe445ee5f43e9f856f7866ea30072404d283b453e0ed3b5db38bb16ea1e83dd"
+      "sha256": "1845fd2f37d3562c2ae72ea377ede8f97b4946b6c30b446a092fa38e858c9097"
     }
   ],
-  "generated_at": "2026-12-03T22:17:26+00:00",
+  "generated_at": "2026-12-03T22:49:51+00:00",
   "notes": "Prototype build from pinned RefSeq accessions. A technical demonstration of acquisition and publication, not an independently curated release.",
   "panels": [
     {
@@ -117,7 +117,7 @@
     "taxonomy_assignment": 0,
     "viral_cluster": 23
   },
-  "release_version": "0.8.0",
+  "release_version": "0.8.1",
   "schema_version": "2.1",
   "sources": [
     {
@@ -143,7 +143,7 @@
       "publication_doi": "10.1371/journal.ppat.1006292",
       "redistribution": "permitted",
       "repository": "pubmed",
-      "source_id": "UBVDS00000002",
+      "source_id": "UBVDS00009001",
       "source_version": "2017",
       "study_accession": "PMID28328962",
       "title": "The blood DNA virome in 8,000 humans"
@@ -157,7 +157,7 @@
       "publication_doi": "10.1002/jmv.71081",
       "redistribution": "permitted",
       "repository": "pubmed",
-      "source_id": "UBVDS00000003",
+      "source_id": "UBVDS00009002",
       "source_version": "2026",
       "study_accession": "PMID42515825",
       "title": "A Snapshot of the UK Blood Donor Plasma Virome: A Retrospective Cross-Sectional Cohort Study"
@@ -171,7 +171,7 @@
       "publication_doi": "10.1111/trf.16110",
       "redistribution": "permitted",
       "repository": "pubmed",
-      "source_id": "UBVDS00000004",
+      "source_id": "UBVDS00009003",
       "source_version": "2021",
       "study_accession": "PMID33026130",
       "title": "Detection of dengue, chikungunya, and Zika RNA in blood donors from Southeast Asia"
@@ -185,7 +185,7 @@
       "publication_doi": "10.46234/ccdcw2025.058",
       "redistribution": "permitted",
       "repository": "pubmed",
-      "source_id": "UBVDS00000005",
+      "source_id": "UBVDS00009004",
       "source_version": "2025",
       "study_accession": "PMID40226220",
       "title": "Two-Year Surveillance of Dengue, Zika, and Chikungunya Viruses Among Chinese Blood Donors - Guangxi and Yunnan PLADs, China, 2022-2023"
@@ -199,7 +199,7 @@
       "publication_doi": "10.1016/j.bjid.2019.01.005",
       "redistribution": "permitted",
       "repository": "pubmed",
-      "source_id": "UBVDS00000006",
+      "source_id": "UBVDS00009005",
       "source_version": "2019",
       "study_accession": "PMID30807732",
       "title": "Polyomaviruses BK and JC DNA infection in peripheral blood cells from blood donors"
@@ -213,7 +213,7 @@
       "publication_doi": NaN,
       "redistribution": "permitted",
       "repository": "cdc_mmwr",
-      "source_id": "UBVDS00000007",
+      "source_id": "UBVDS00009006",
       "source_version": "2003",
       "study_accession": "mm5238a6",
       "title": "Update: Detection of West Nile Virus in Blood Donations - United States, 2003"
@@ -227,7 +227,7 @@
       "publication_doi": "10.1038/s42003-026-10221-z",
       "redistribution": "permitted",
       "repository": "pubmed",
-      "source_id": "UBVDS00000008",
+      "source_id": "UBVDS00009007",
       "source_version": "2026",
       "study_accession": "PMID42098310",
       "title": "HIV-driven virome dysbiosis unveils distinct virome features and inter-viral correlations in blood and respiratory niches"
@@ -241,7 +241,7 @@
       "publication_doi": "10.1371/journal.pone.0229424",
       "redistribution": "permitted",
       "repository": "pubmed",
-      "source_id": "UBVDS00000009",
+      "source_id": "UBVDS00009008",
       "source_version": "2020",
       "study_accession": "PMID32107499",
       "title": "Performance evaluation of a laboratory developed PCR test for quantitation of HIV-2 viral RNA"

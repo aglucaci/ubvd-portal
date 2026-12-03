@@ -29,7 +29,7 @@
       "notes": "Moustafa et al. 2017, PLoS Pathog 13(3):e1006292, n=8,240. Specimen recorded as other_blood_fraction because the paper says only 'blood' and never names the fraction. Human adenovirus in 9 individuals (0.11%); the paper does not resolve species.",
       "sample_id": "",
       "sequencing_strategy": "dna_shotgun",
-      "source_id": "UBVDS00000002",
+      "source_id": "UBVDS00009001",
       "specimen_type": "other_blood_fraction",
       "supporting_reads": ""
     }
