@@ -1,8 +1,39 @@
 {
   "ambiguity": [],
-  "blood_evidence": null,
+  "blood_evidence": {
+    "any_longitudinal_support": "no",
+    "any_negative_control_checked": "yes",
+    "best_evidence_strength": "moderate",
+    "flagged_fraction": 0.0,
+    "max_coverage_breadth": null,
+    "n_detections": 1,
+    "n_studies": 1,
+    "specimen_types": [
+      "plasma"
+    ]
+  },
   "cluster_siblings": [],
-  "detections": [],
+  "detections": [
+    {
+      "ambiguous_mapping_flag": "no",
+      "contamination_concern": "no",
+      "detection_id": "UBVDD00000027",
+      "detection_method": "WRAIR laboratory-developed qRT-PCR against the HIV-2 5' LTR (R/U5), TaqMan MGB probe on a 7500 Fast Dx, calibrated to the WHO HIV-2 International Standard 08/150",
+      "evidence_strength": "moderate",
+      "genome_coverage_breadth": "",
+      "genome_id": "UBVDG00000004",
+      "longitudinal_support": "no",
+      "mean_depth": "",
+      "negative_control_checked": "yes",
+      "negative_control_result": "negative",
+      "notes": "Jagodzinski et al. 2020, PLoS ONE 15(2):e0229424. HIV-2 RNA quantified in plasma from 220 serologically confirmed HIV-2 patients in Cote d'Ivoire; 37.3% were undetectable and 7.3% exceeded 100,000 copies/mL, which matches the well-described tendency of untreated HIV-2 infection toward low or absent plasma viraemia. Controls are the strongest of any curated study so far: no amplification in any of 38 negative run controls or in the no-template controls, and plasma from 21 uninfected donors was consistently not detected, so the control result is recorded as negative rather than unknown. The assay did not amplify HIV-1 subtypes A, B, C, D, CRF01_AE or CRF02_AG, nor HBV or HCV, so the detection is not flagged ambiguous against HIV-1 despite the two viruses sharing this catalogue. This is an assay-validation study on specimens from known patients, not a prevalence survey, so the percentages describe that panel and not any population.",
+      "sample_id": "",
+      "sequencing_strategy": "amplicon",
+      "source_id": "UBVDS00000009",
+      "specimen_type": "plasma",
+      "supporting_reads": ""
+    }
+  ],
   "host_predictions": [],
   "source": {
     "acquisition_date": "2026-12-03",
@@ -20,10 +51,10 @@
   },
   "summary": {
     "background_class": "not_background",
-    "blood_association_tier": "B0",
-    "blood_detections": 0,
-    "blood_evidence": "none_recorded",
-    "blood_studies": 0,
+    "blood_association_tier": "B3",
+    "blood_detections": 1,
+    "blood_evidence": "moderate",
+    "blood_studies": 1,
     "cluster_id": "UBVDC00000004",
     "cluster_size": 1,
     "common_name": "Human immunodeficiency virus 2",

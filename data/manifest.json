@@ -1,8 +1,8 @@
 {
   "database": "Unified Blood Virome Database",
   "environment": {
-    "built_at": "2026-12-03T21:50:45+00:00",
-    "git_commit": "b036da145b005893925540a2699f431e49b92fbb",
+    "built_at": "2026-12-03T22:17:26+00:00",
+    "git_commit": "c8c500ac9c9c43821f98f241782ddc8057d8f36d",
     "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
     "python_version": "3.13.12",
     "schema_version": "2.1",
@@ -12,80 +12,80 @@
     {
       "bytes": 343823,
       "path": "fasta/ubvd-comprehensive.fna.gz",
-      "sha256": "33c1aefa0cd4b23cf2e65454d81b354a2f3253e0f009a69c3b0bb16687d5f949"
+      "sha256": "843db3933fe3951b7a01177bb367dbad7eb26a6c3d791f0ff40757c4289383c7"
     },
     {
       "bytes": 343824,
       "path": "fasta/ubvd-representative.fna.gz",
-      "sha256": "1141a7e1e19e243fadd2231ef2be29133be68019a1da7781e7c0568edc013be9"
+      "sha256": "e3f5692c209450fdbf902acb8fff2b09d83fa783e45a728f5127edbaba8b16ad"
     },
     {
-      "bytes": 9980,
+      "bytes": 11460,
       "path": "provenance.json",
-      "sha256": "7c33dfba291c9bb32bc230b881896078fc99420193c5a211f4d796263a0ab6d9"
+      "sha256": "4cb94eaf812221d1aa3028cee3ec83cab93b6f1a834561efe7e54156a319a09c"
     },
     {
       "bytes": 414,
       "path": "tables/acquisition.tsv.gz",
-      "sha256": "45dac7b86749baf319be10672ee193a0d89b572fc127b17703b17084b4e14007"
+      "sha256": "45d3211fb2a7de084313987f5cd8f5a00214a820afc4852f783027604399e399"
     },
     {
-      "bytes": 4607,
+      "bytes": 5091,
       "path": "tables/blood_detection.tsv.gz",
-      "sha256": "c5c225b0f457f453e9ad67de3f092a2a9f8236326c71d8f0e1c5556846672ee4"
+      "sha256": "388c190fe0f0b6300c6b665fa535860cde30c90fad10ababf46cfc897105dd0b"
     },
     {
       "bytes": 235,
       "path": "tables/cluster_member.tsv.gz",
-      "sha256": "089adf370039ca209899ced41e714fc32d486928963b0cdda59c3a6d2f7e771f"
+      "sha256": "203d7544e8673b046f100968fb579079d44593e4f22b677a2536af5e78f1950f"
     },
     {
       "bytes": 92,
       "path": "tables/gene.tsv.gz",
-      "sha256": "10a007d8dc7bcdf77fb3bb946bff549e86fd147206024e079aed95660a1dc4a1"
+      "sha256": "1bac4504cfd6e340715dca4fc9dacb1e72c6a91a1475655ec24ec26a2324afb2"
     },
     {
-      "bytes": 3435,
+      "bytes": 3433,
       "path": "tables/genome.tsv.gz",
-      "sha256": "b526603b36886c3969ea495c6ff446b2e1f8cd2c6c2912482b5dd2cb43651334"
+      "sha256": "caf4c57b3065f281c338a1b1aa33ab6a37cf13cce7a0002b9b188f43a8b4d448"
     },
     {
       "bytes": 101,
       "path": "tables/host_prediction.tsv.gz",
-      "sha256": "924a66096fbda59a9b538e9df18dffd2252e6e74d3a61e9ae09b0c0e60e9a55f"
+      "sha256": "19e383102eff1983ea1a9bde4ea9724c0a27042f4951f52b8fb03a220f96d2f8"
     },
     {
       "bytes": 144,
       "path": "tables/mapping_ambiguity.tsv.gz",
-      "sha256": "5f6f32ee0c737bf0a1e4bcbd0e5867910caeb2800e912757546f4ac6f785aecb"
+      "sha256": "55387ccedb9877228c67cc83eb6bcfb04bb771ce1b2e7714551c60b709d047f0"
     },
     {
       "bytes": 423,
       "path": "tables/panel_member.tsv.gz",
-      "sha256": "9facef8c1a8558cb04d72284e242c36d68cfd7cbdc292854d15f87d27df1a25d"
+      "sha256": "d19634be7bff8efe403cf451886348a3cd5a9e43faaa4567edf4ca86ec4963a7"
     },
     {
-      "bytes": 3540,
+      "bytes": 4056,
       "path": "tables/source_study.tsv.gz",
-      "sha256": "f2422ea2a0287e8e3f43b91a59c107b5eb2954f2843ebdf82e2b671c39acc426"
+      "sha256": "ffed29e44f768d53e8fbe03ae76fabe43f8be9cfb652a97bdbdb4b3addb13361"
     },
     {
       "bytes": 140,
       "path": "tables/taxonomy_assignment.tsv.gz",
-      "sha256": "31259d88be2247d8fac4fd5cd0e47e1251167b3b3f54e0081578c61e144d690d"
+      "sha256": "4106cc0e596fc53e6342320c2d6142d6f284387fc6d048aa58abcda47a7d3351"
     },
     {
       "bytes": 290,
       "path": "tables/viral_cluster.tsv.gz",
-      "sha256": "f0516c2b0d000102e0753c39ad2ffb72e17473158117374a98fff4ba60f55904"
+      "sha256": "2c301539f3565aaece4f2ec1884236d0d27e534dd3d7430d95a80fe91b6a033a"
     },
     {
-      "bytes": 217088,
+      "bytes": 225280,
       "path": "ubvd.sqlite",
-      "sha256": "c7a1bcb0c3146ab17443364bc27445e715d0abb3467dcdc8fc9d6d3b950bd415"
+      "sha256": "4fe445ee5f43e9f856f7866ea30072404d283b453e0ed3b5db38bb16ea1e83dd"
     }
   ],
-  "generated_at": "2026-12-03T21:50:45+00:00",
+  "generated_at": "2026-12-03T22:17:26+00:00",
   "notes": "Prototype build from pinned RefSeq accessions. A technical demonstration of acquisition and publication, not an independently curated release.",
   "panels": [
     {
@@ -105,7 +105,7 @@
   ],
   "record_counts": {
     "acquisition": 1,
-    "blood_detection": 26,
+    "blood_detection": 27,
     "cluster_member": 23,
     "gene": 0,
     "genome": 23,
@@ -113,11 +113,11 @@
     "mapping_ambiguity": 1,
     "panel_member": 46,
     "source_sample": 0,
-    "source_study": 8,
+    "source_study": 9,
     "taxonomy_assignment": 0,
     "viral_cluster": 23
   },
-  "release_version": "0.7.0",
+  "release_version": "0.8.0",
   "schema_version": "2.1",
   "sources": [
     {
@@ -231,6 +231,20 @@
       "source_version": "2026",
       "study_accession": "PMID42098310",
       "title": "HIV-driven virome dysbiosis unveils distinct virome features and inter-viral correlations in blood and respiratory niches"
+    },
+    {
+      "acquisition_date": NaN,
+      "availability": "public",
+      "curation_notes": "Jagodzinski et al. 2020, PLoS ONE 15(2):e0229424, CC0. An assay-validation study rather than a prevalence survey: 220 clinical plasma specimens from Cote d'Ivoire, each reactive on an HIV-1/2 Ag/Ab combo assay and confirmed HIV-2 by a differentiation EIA or by an independent HIV-2 RNA assay, and all serologically non-reactive for HIV-1. The WRAIR qRT-PCR targets 134 bp of the conserved 5' LTR (R/U5) with a TaqMan MGB probe on a 7500 Fast Dx, RNA from 0.4 mL plasma, calibrated against an in-house transcript and tied to the WHO HIV-2 International Standard 08/150 at 13.7 copies/IU. Limit of detection 79 copies/mL at 95%. The paper reports 7.3% of clinical samples above 100,000 copies/mL and 37.3% undetectable; a per-replicate breakdown appears in parts of the text that were not read verbatim and is not curated here. Specificity was tested against HIV-1 subtypes A, B, C, D, CRF01_AE and CRF02_AG and against HBV and HCV, none of which amplified.",
+      "data_type": "assay_validation",
+      "inclusion_status": "accepted",
+      "publication_doi": "10.1371/journal.pone.0229424",
+      "redistribution": "permitted",
+      "repository": "pubmed",
+      "source_id": "UBVDS00000009",
+      "source_version": "2020",
+      "study_accession": "PMID32107499",
+      "title": "Performance evaluation of a laboratory developed PCR test for quantitation of HIV-2 viral RNA"
     }
   ],
   "tables": [
