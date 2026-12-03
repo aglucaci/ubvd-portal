@@ -36,18 +36,18 @@
       "complete"
     ]
   },
-  "generated_at": "2026-12-03T16:41:41+00:00",
-  "git_commit": "1057bef9ed843b207947a37914ae2d6d3b8c6225",
-  "n_clusters": 3,
-  "n_genomes": 3,
+  "generated_at": "2026-12-03T20:13:59+00:00",
+  "git_commit": "408611bdd6b70986f07847fa039c4c2d329a914a",
+  "n_clusters": 23,
+  "n_genomes": 23,
   "n_panels": 2,
   "n_with_blood_evidence": 0,
-  "n_without_blood_evidence": 3,
+  "n_without_blood_evidence": 23,
   "panel_counts": {
-    "comprehensive": 3,
-    "representative": 3
+    "comprehensive": 23,
+    "representative": 23
   },
-  "release_version": "0.1.0",
+  "release_version": "0.2.0",
   "schema_version": "2.1",
   "withheld_genomes": 0
 }

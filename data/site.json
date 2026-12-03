@@ -1,15 +1,15 @@
 {
-  "built_at": "2026-12-03T16:41:42+00:00",
+  "built_at": "2026-12-03T20:13:59+00:00",
   "downloads": [
     {
-      "bytes": 4120,
+      "bytes": 343823,
       "hosted": true,
       "href": "data/ubvd-comprehensive.fna.gz",
       "name": "ubvd-comprehensive.fna.gz",
       "panel": "comprehensive"
     },
     {
-      "bytes": 4121,
+      "bytes": 343824,
       "hosted": true,
       "href": "data/ubvd-representative.fna.gz",
       "name": "ubvd-representative.fna.gz",
@@ -17,7 +17,7 @@
     },
     {
       "alias_of": "ubvd-representative.fna.gz",
-      "bytes": 4121,
+      "bytes": 343824,
       "hosted": true,
       "href": "data/references.fasta.gz",
       "name": "references.fasta.gz",
@@ -26,11 +26,12 @@
   ],
   "notes": "Prototype build from pinned RefSeq accessions. A technical demonstration of acquisition and publication, not an independently curated release.",
   "release_url": "",
-  "release_version": "0.1.0",
+  "release_version": "0.2.0",
   "repository_url": "",
   "tables": [
     "cluster_member",
     "genome",
+    "mapping_ambiguity",
     "panel_member",
     "source_study",
     "viral_cluster"

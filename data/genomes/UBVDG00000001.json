@@ -29,7 +29,7 @@
     "common_name": "Hepatitis B virus",
     "completeness": 100.0,
     "contamination_tier": "C0",
-    "curation_note": "Small DNA virus with well-established blood relevance; a natural first reference for a blood virome resource.",
+    "curation_note": "Bloodborne pathogen. Screened in donated blood; establishes chronic hepatic infection with sustained viraemia.",
     "family": "",
     "gc_content": 48.492,
     "genome_id": "UBVDG00000001",

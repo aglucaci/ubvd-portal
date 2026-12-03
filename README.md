@@ -23,9 +23,15 @@ by a second filter that could drift away from the first.
 
 ## The current build
 
-A prototype build from three pinned RefSeq accessions: a technical
-demonstration of acquisition, curation and publication, not an independently
-curated scientific release. `data/site.json` records the build time and the
+A human blood reference panel of 23 pinned RefSeq accessions, spanning the
+recognised bloodborne pathogens, the persistent and commensal viruses found
+in the blood of healthy people, and two bacteriophages carried as background
+controls. Each record's curation note says which of those it is and why it
+is here.
+
+It is a reference panel, not a survey: **no blood detection evidence has been
+curated into it yet**, so every genome sits at blood-association tier B0.
+B0 means nobody has assessed it, never that the virus is absent from blood. `data/site.json` records the build time and the
 release it was made from; `data/manifest.json` is the release manifest
 verbatim.
 
