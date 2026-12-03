@@ -6,9 +6,10 @@
     "best_evidence_strength": "moderate",
     "flagged_fraction": 0.0,
     "max_coverage_breadth": null,
-    "n_detections": 1,
-    "n_studies": 1,
+    "n_detections": 2,
+    "n_studies": 2,
     "specimen_types": [
+      "pbmc",
       "plasma"
     ]
   },
@@ -32,6 +33,25 @@
       "source_id": "UBVDS00000003",
       "specimen_type": "plasma",
       "supporting_reads": ""
+    },
+    {
+      "ambiguous_mapping_flag": "no",
+      "contamination_concern": "no",
+      "detection_id": "UBVDD00000024",
+      "detection_method": "semi-nested PCR with virus-specific inner primers, quantified by SYBR green qPCR against plasmid standards",
+      "evidence_strength": "moderate",
+      "genome_coverage_breadth": "",
+      "genome_id": "UBVDG00000019",
+      "longitudinal_support": "no",
+      "mean_depth": "",
+      "negative_control_checked": "yes",
+      "negative_control_result": "negative",
+      "notes": "Haghighi et al. 2019, Braz J Infect Dis 23(1):22-26. 250 healthy blood donors in Shiraz, Iran, 2017, PBMCs separated on Ficoll-Paque. A no-template control was run and the paper reports that none of the negative controls amplified, and a beta-actin PCR on every sample excluded inhibition - the first curated study to report a negative control result rather than leaving it unstated. No PCR product was sequenced, so species assignment rests on the specificity of the inner primers. BK polyomavirus DNA in 66 of 250 donors (26.4%), at 146 to 34,514 copies per million cells. The Discussion gives 24.6% against the Results' 26.4%, and sex-stratified counts in the text sum to 65; the Results figure is the one recorded. Eleven donors carried both BK and JC polyomavirus.",
+      "sample_id": "",
+      "sequencing_strategy": "amplicon",
+      "source_id": "UBVDS00000006",
+      "specimen_type": "pbmc",
+      "supporting_reads": ""
     }
   ],
   "host_predictions": [],
@@ -51,10 +71,10 @@
   },
   "summary": {
     "background_class": "not_background",
-    "blood_association_tier": "B3",
-    "blood_detections": 1,
+    "blood_association_tier": "B2",
+    "blood_detections": 2,
     "blood_evidence": "moderate",
-    "blood_studies": 1,
+    "blood_studies": 2,
     "cluster_id": "UBVDC00000019",
     "cluster_size": 1,
     "common_name": "BK polyomavirus",

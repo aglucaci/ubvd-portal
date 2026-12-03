@@ -72,10 +72,10 @@
     },
     {
       "background_class": "not_background",
-      "blood_association_tier": "B0",
-      "blood_detections": 0,
-      "blood_evidence": "none_recorded",
-      "blood_studies": 0,
+      "blood_association_tier": "B4",
+      "blood_detections": 1,
+      "blood_evidence": "weak",
+      "blood_studies": 1,
       "cluster_id": "UBVDC00000003",
       "cluster_size": 1,
       "common_name": "Human immunodeficiency virus 1",
@@ -212,10 +212,10 @@
     },
     {
       "background_class": "not_background",
-      "blood_association_tier": "B0",
-      "blood_detections": 0,
-      "blood_evidence": "none_recorded",
-      "blood_studies": 0,
+      "blood_association_tier": "B4",
+      "blood_detections": 1,
+      "blood_evidence": "weak",
+      "blood_studies": 1,
       "cluster_id": "UBVDC00000007",
       "cluster_size": 1,
       "common_name": "West Nile virus",
@@ -632,10 +632,10 @@
     },
     {
       "background_class": "not_background",
-      "blood_association_tier": "B3",
-      "blood_detections": 1,
+      "blood_association_tier": "B2",
+      "blood_detections": 2,
       "blood_evidence": "moderate",
-      "blood_studies": 1,
+      "blood_studies": 2,
       "cluster_id": "UBVDC00000019",
       "cluster_size": 1,
       "common_name": "BK polyomavirus",
@@ -667,10 +667,10 @@
     },
     {
       "background_class": "not_background",
-      "blood_association_tier": "B0",
-      "blood_detections": 0,
-      "blood_evidence": "none_recorded",
-      "blood_studies": 0,
+      "blood_association_tier": "B3",
+      "blood_detections": 1,
+      "blood_evidence": "moderate",
+      "blood_studies": 1,
       "cluster_id": "UBVDC00000020",
       "cluster_size": 1,
       "common_name": "JC polyomavirus",
@@ -816,6 +816,7 @@
       "blood_association_tier": [
         "B0",
         "B1",
+        "B2",
         "B3",
         "B4",
         "B5"
@@ -854,18 +855,18 @@
         "complete"
       ]
     },
-    "generated_at": "2026-12-03T21:02:46+00:00",
-    "git_commit": "882656a277e0580951ab9cb8f5b9ba31ddf532ea",
+    "generated_at": "2026-12-03T21:50:45+00:00",
+    "git_commit": "b036da145b005893925540a2699f431e49b92fbb",
     "n_clusters": 23,
     "n_genomes": 23,
     "n_panels": 2,
-    "n_with_blood_evidence": 17,
-    "n_without_blood_evidence": 6,
+    "n_with_blood_evidence": 20,
+    "n_without_blood_evidence": 3,
     "panel_counts": {
       "comprehensive": 23,
       "representative": 23
     },
-    "release_version": "0.6.0",
+    "release_version": "0.7.0",
     "schema_version": "2.1",
     "withheld_genomes": 0
   }

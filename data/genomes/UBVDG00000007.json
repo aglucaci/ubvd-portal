@@ -1,8 +1,39 @@
 {
   "ambiguity": [],
-  "blood_evidence": null,
+  "blood_evidence": {
+    "any_longitudinal_support": "yes",
+    "any_negative_control_checked": "no",
+    "best_evidence_strength": "weak",
+    "flagged_fraction": 0.0,
+    "max_coverage_breadth": null,
+    "n_detections": 1,
+    "n_studies": 1,
+    "specimen_types": [
+      "other_blood_fraction"
+    ]
+  },
   "cluster_siblings": [],
-  "detections": [],
+  "detections": [
+    {
+      "ambiguous_mapping_flag": "no",
+      "contamination_concern": "yes",
+      "detection_id": "UBVDD00000025",
+      "detection_method": "minipool nucleic acid amplification testing (pools of 6 or 16) with individual-donation testing to resolve reactive pools; confirmation by different NAT formats and follow-up WNV-specific IgM and IgG",
+      "evidence_strength": "weak",
+      "genome_coverage_breadth": "",
+      "genome_id": "UBVDG00000007",
+      "longitudinal_support": "yes",
+      "mean_depth": "",
+      "negative_control_checked": "unknown",
+      "negative_control_result": "unknown",
+      "notes": "MMWR, 'Update: Detection of West Nile Virus in Blood Donations - United States, 2003', posted 2003-09-18. About 2.5 million donations screened from late June to mid-September 2003; 1,285 initially reactive and 601 (0.02%) classed as presumptive viremic donations. The report's own term is PRESUMPTIVE viremic, defined on NAT reactivity alone, so no validated grade is asserted here even though individual donors were followed and seroconverted: one at 30 days was ID-NAT nonreactive but IgM and IgG positive, and a Nebraska donor's convalescent serum at 45 days contained antibody absent from the index sample. Of 333 viremic donors with demographic data, 296 (89%) stayed asymptomatic, 35 (11%) developed West Nile fever and two developed meningoencephalitis; two transfusion-associated transmissions were identified. longitudinal_support is 'yes' for those documented follow-up samples. The report states nothing about no-template controls, so the control fields stay unknown and the detection is capped below strong. The donation material is not named beyond 'donation samples', so the specimen is the unspecified blood category.",
+      "sample_id": "",
+      "sequencing_strategy": "amplicon",
+      "source_id": "UBVDS00000007",
+      "specimen_type": "other_blood_fraction",
+      "supporting_reads": ""
+    }
+  ],
   "host_predictions": [],
   "source": {
     "acquisition_date": "2026-12-03",
@@ -20,10 +51,10 @@
   },
   "summary": {
     "background_class": "not_background",
-    "blood_association_tier": "B0",
-    "blood_detections": 0,
-    "blood_evidence": "none_recorded",
-    "blood_studies": 0,
+    "blood_association_tier": "B4",
+    "blood_detections": 1,
+    "blood_evidence": "weak",
+    "blood_studies": 1,
     "cluster_id": "UBVDC00000007",
     "cluster_size": 1,
     "common_name": "West Nile virus",

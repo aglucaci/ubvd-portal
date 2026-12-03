@@ -1,8 +1,39 @@
 {
   "ambiguity": [],
-  "blood_evidence": null,
+  "blood_evidence": {
+    "any_longitudinal_support": "no",
+    "any_negative_control_checked": "yes",
+    "best_evidence_strength": "moderate",
+    "flagged_fraction": 0.0,
+    "max_coverage_breadth": null,
+    "n_detections": 1,
+    "n_studies": 1,
+    "specimen_types": [
+      "pbmc"
+    ]
+  },
   "cluster_siblings": [],
-  "detections": [],
+  "detections": [
+    {
+      "ambiguous_mapping_flag": "no",
+      "contamination_concern": "no",
+      "detection_id": "UBVDD00000023",
+      "detection_method": "semi-nested PCR with virus-specific inner primers, quantified by SYBR green qPCR against plasmid standards",
+      "evidence_strength": "moderate",
+      "genome_coverage_breadth": "",
+      "genome_id": "UBVDG00000020",
+      "longitudinal_support": "no",
+      "mean_depth": "",
+      "negative_control_checked": "yes",
+      "negative_control_result": "negative",
+      "notes": "Haghighi et al. 2019, Braz J Infect Dis 23(1):22-26. 250 healthy blood donors in Shiraz, Iran, 2017, PBMCs separated on Ficoll-Paque. A no-template control was run and the paper reports that none of the negative controls amplified, and a beta-actin PCR on every sample excluded inhibition - the first curated study to report a negative control result rather than leaving it unstated. No PCR product was sequenced, so species assignment rests on the specificity of the inner primers. JC polyomavirus DNA in 45 of 250 donors (18%), at 65 to 21,250 copies per million cells. Table 3 gives 44 positives against the Results' 45, and its load maximum is 30,234 rather than the abstract's 21,250; the Results figure is the one recorded. Detection is in the cellular fraction, which matters: a 400-donor study using plasma found no JC polyomavirus DNA at all, so the compartment is part of the claim and not an incidental detail.",
+      "sample_id": "",
+      "sequencing_strategy": "amplicon",
+      "source_id": "UBVDS00000006",
+      "specimen_type": "pbmc",
+      "supporting_reads": ""
+    }
+  ],
   "host_predictions": [],
   "source": {
     "acquisition_date": "2026-12-03",
@@ -20,10 +51,10 @@
   },
   "summary": {
     "background_class": "not_background",
-    "blood_association_tier": "B0",
-    "blood_detections": 0,
-    "blood_evidence": "none_recorded",
-    "blood_studies": 0,
+    "blood_association_tier": "B3",
+    "blood_detections": 1,
+    "blood_evidence": "moderate",
+    "blood_studies": 1,
     "cluster_id": "UBVDC00000020",
     "cluster_size": 1,
     "common_name": "JC polyomavirus",

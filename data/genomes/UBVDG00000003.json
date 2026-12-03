@@ -1,8 +1,39 @@
 {
   "ambiguity": [],
-  "blood_evidence": null,
+  "blood_evidence": {
+    "any_longitudinal_support": "no",
+    "any_negative_control_checked": "no",
+    "best_evidence_strength": "weak",
+    "flagged_fraction": 0.0,
+    "max_coverage_breadth": null,
+    "n_detections": 1,
+    "n_studies": 1,
+    "specimen_types": [
+      "plasma"
+    ]
+  },
   "cluster_siblings": [],
-  "detections": [],
+  "detections": [
+    {
+      "ambiguous_mapping_flag": "no",
+      "contamination_concern": "yes",
+      "detection_id": "UBVDD00000026",
+      "detection_method": "quantitative HIV-1 RNA viral load testing",
+      "evidence_strength": "weak",
+      "genome_coverage_breadth": "",
+      "genome_id": "UBVDG00000003",
+      "longitudinal_support": "no",
+      "mean_depth": "",
+      "negative_control_checked": "unknown",
+      "negative_control_result": "unknown",
+      "notes": "Li et al. 2026, Commun Biol 9:958. Curated from the study's CLINICAL measurements only, not from its metagenomics: HIV-1 RNA was quantified in 203 people living with HIV on antiretroviral therapy, of whom 41 had detectable virus and 162 (79.8%) were fully suppressed. That is quantified viral nucleic acid in blood under clinical diagnosis, which is why the row exists; the paper's pooled virome libraries report relative abundance within a pool rather than per-person prevalence and contain several unreconciled figures, so none of them are curated. Plasma is recorded because HIV-1 RNA load is a plasma measurement by the nature of the assay, though the paper does not name the fraction in the text read. No control statement covers the viral load testing, so the control fields stay unknown.",
+      "sample_id": "",
+      "sequencing_strategy": "amplicon",
+      "source_id": "UBVDS00000008",
+      "specimen_type": "plasma",
+      "supporting_reads": ""
+    }
+  ],
   "host_predictions": [],
   "source": {
     "acquisition_date": "2026-12-03",
@@ -20,10 +51,10 @@
   },
   "summary": {
     "background_class": "not_background",
-    "blood_association_tier": "B0",
-    "blood_detections": 0,
-    "blood_evidence": "none_recorded",
-    "blood_studies": 0,
+    "blood_association_tier": "B4",
+    "blood_detections": 1,
+    "blood_evidence": "weak",
+    "blood_studies": 1,
     "cluster_id": "UBVDC00000003",
     "cluster_size": 1,
     "common_name": "Human immunodeficiency virus 1",
