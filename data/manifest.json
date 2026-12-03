@@ -1,8 +1,8 @@
 {
   "database": "Unified Blood Virome Database",
   "environment": {
-    "built_at": "2026-12-03T20:38:59+00:00",
-    "git_commit": "f0dd698833904997d3966d9d85fd3c8b928579d7",
+    "built_at": "2026-12-03T20:47:15+00:00",
+    "git_commit": "72c4d850e85f509997ca280940afe19d879aa87e",
     "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
     "python_version": "3.13.12",
     "schema_version": "2.1",
@@ -12,80 +12,80 @@
     {
       "bytes": 343823,
       "path": "fasta/ubvd-comprehensive.fna.gz",
-      "sha256": "4265214be001387b8ce9f5cfc9081fac3d0a6940463f2b4d60720b0c85161a44"
+      "sha256": "3fd1175f79b6c74da6d43c87a5c0f668d7cabe4abb77513a16a67590a776c6af"
     },
     {
       "bytes": 343824,
       "path": "fasta/ubvd-representative.fna.gz",
-      "sha256": "eb78d6baab3d98ad4a71b68ee13a3994cfd3d0ee0c542a436ffbe6327a130d81"
+      "sha256": "c0a6c95d146a82d827718a686bca1c332ffb05d926fbb5a1af44351245451d17"
     },
     {
-      "bytes": 2848,
+      "bytes": 4290,
       "path": "provenance.json",
-      "sha256": "c988095df7332e37b42deedaf82953f40b53c6cfd2bbd92ba09ea756d47e4725"
+      "sha256": "499f549273c204fd9bde15f0fe014c539d340c9ef6d4fa794a8adc389c8e6799"
     },
     {
       "bytes": 414,
       "path": "tables/acquisition.tsv.gz",
-      "sha256": "ce4cd0f9dddbbba64658baee35143582cd79f1d401d706366bc05a0194511886"
+      "sha256": "2b76f49328a8bb8143943192dbc4ab64f88ebdc0b350e92ed30a4d9c42df7046"
     },
     {
-      "bytes": 2191,
+      "bytes": 2544,
       "path": "tables/blood_detection.tsv.gz",
-      "sha256": "b11b1c036d10da801d354fe104db66e4c80a0700fd3eade9a1ea04436b989ba2"
+      "sha256": "e03556626720b7e9607f6809fed041555fcbe60b1e28122b217ae5f168c0a91e"
     },
     {
       "bytes": 235,
       "path": "tables/cluster_member.tsv.gz",
-      "sha256": "3427cdab1c9d00260d9a3691be5574a4ea5c47914da0c2303fdac85536a0512d"
+      "sha256": "c50b0cc6bbfbda6a93948127957524749d5fc16527fc51facc0918bdb600b8b2"
     },
     {
       "bytes": 92,
       "path": "tables/gene.tsv.gz",
-      "sha256": "e0f5e15ceac0dae0a2a0976d6a5b8ff484ddf302bd38ec10a43ac4a86c680525"
+      "sha256": "fb0b2c8c3606b27a9be5386f6505e03f85c01f022e605991634e1cf79811bce3"
     },
     {
-      "bytes": 3432,
+      "bytes": 3434,
       "path": "tables/genome.tsv.gz",
-      "sha256": "737af74dcd5b2bb0ace60e4a15b90a780da6976c59896adbccb562e482fd7aca"
+      "sha256": "468073ebf504b6f89a6314a30b995a2f8931f86e00bd7db59726bf5a5b6c6d3a"
     },
     {
       "bytes": 101,
       "path": "tables/host_prediction.tsv.gz",
-      "sha256": "f04d55c50b207175b5aa4754d908489c949878c5b8ea932ea63d33e8bb9dcc54"
+      "sha256": "98cea258d68f38e6aecd7587d352d3b5bca53190b2b94af9213c9cb0a1e01b3e"
     },
     {
       "bytes": 144,
       "path": "tables/mapping_ambiguity.tsv.gz",
-      "sha256": "9f7f6042526e53b7c5dfdf33e8794711d1d6a0b36f79cefac601c4669fb3f1e0"
+      "sha256": "27ed0d41a84dbb2fda57f1d1c4bd62e5eab196b56da45178aaec0c93d55addba"
     },
     {
       "bytes": 423,
       "path": "tables/panel_member.tsv.gz",
-      "sha256": "73923c45684813c2961814793a24b0b952ada9ac7ad58e2f6aa7a5978bd97dc8"
+      "sha256": "a05a30c8c3770844434261f43407e3b45fe529b5f858a81ce75256cd10de45f0"
     },
     {
-      "bytes": 1010,
+      "bytes": 1535,
       "path": "tables/source_study.tsv.gz",
-      "sha256": "11e525ac9e43fafda92eecbb3966fd7740211641059ba1bdbf0c34e29fa50e3c"
+      "sha256": "3216628df234d06e0213b8ebaf5963c35bc1b0f6e669c41cfcf331a5c7b20d26"
     },
     {
       "bytes": 140,
       "path": "tables/taxonomy_assignment.tsv.gz",
-      "sha256": "58cbbf0eecec0efac7da3a4b7175c6ba02185c546ee1450587937f3d2479cb1d"
+      "sha256": "afd351dd222c6721cdd16d6992636f1cc6ea20a4aa942a8886671e6c1f80ad7b"
     },
     {
       "bytes": 290,
       "path": "tables/viral_cluster.tsv.gz",
-      "sha256": "35a13b931bd61dc18a8059661e788f93ad0c16f69030c7968fd34a22f3100e9f"
+      "sha256": "2061d639626237cf848e5a48895d0ff332c843df6535dfc0ecf798147dabef1f"
     },
     {
-      "bytes": 200704,
+      "bytes": 204800,
       "path": "ubvd.sqlite",
-      "sha256": "503ea0995597e45154a65a289193cd540744cc441bcc0ab391bd15e297fec17f"
+      "sha256": "196130e771706419e3e5e090fc27ab1a72cf644c511ba6e12bdfee322208873b"
     }
   ],
-  "generated_at": "2026-12-03T20:38:59+00:00",
+  "generated_at": "2026-12-03T20:47:15+00:00",
   "notes": "Prototype build from pinned RefSeq accessions. A technical demonstration of acquisition and publication, not an independently curated release.",
   "panels": [
     {
@@ -105,7 +105,7 @@
   ],
   "record_counts": {
     "acquisition": 1,
-    "blood_detection": 20,
+    "blood_detection": 21,
     "cluster_member": 23,
     "gene": 0,
     "genome": 23,
@@ -113,11 +113,11 @@
     "mapping_ambiguity": 1,
     "panel_member": 46,
     "source_sample": 0,
-    "source_study": 3,
+    "source_study": 4,
     "taxonomy_assignment": 0,
     "viral_cluster": 23
   },
-  "release_version": "0.4.0",
+  "release_version": "0.5.0",
   "schema_version": "2.1",
   "sources": [
     {
@@ -161,6 +161,20 @@
       "source_version": "2026",
       "study_accession": "PMID42515825",
       "title": "A Snapshot of the UK Blood Donor Plasma Virome: A Retrospective Cross-Sectional Cohort Study"
+    },
+    {
+      "acquisition_date": NaN,
+      "availability": "public",
+      "curation_notes": "Stanley et al. 2021, Transfusion 61(1):134-143. Individual-donation NAT on EDTA plasma from routine blood donations: 3,045 donations in Vietnam (October-December 2018) and about 6,000 in Thailand (May-November 2019). cobas CHIKV/DENV and cobas Zika on the cobas 6800/8800, with every reactive donation confirmed by an independent assay (Altona RealStar RT-PCR or heminested PCR). Confirmed: dengue 9 of 3,045 in Vietnam (0.296%, 95% CI 0.135-0.560) and 4 of 6,000 in Thailand (0.067%, 0.018-0.171); chikungunya 2 of 6,000 in Thailand (0.033%, 0.004-0.120); Zika 1 of 6,005 in Thailand (0.017%, 0.000-0.093). The dengue detections are NOT curated against UBVDG00000009: the paper states that serotypes were not determined, and this catalogue holds Dengue virus 1 specifically, so attributing them would be the curator's inference rather than the study's finding. Vietnam reported no Zika-reactive and no chikungunya-reactive donations.",
+      "data_type": "blood_donor_screening",
+      "inclusion_status": "accepted",
+      "publication_doi": "10.1111/trf.16110",
+      "redistribution": "permitted",
+      "repository": "pubmed",
+      "source_id": "UBVDS00000004",
+      "source_version": "2021",
+      "study_accession": "PMID33026130",
+      "title": "Detection of dengue, chikungunya, and Zika RNA in blood donors from Southeast Asia"
     }
   ],
   "tables": [

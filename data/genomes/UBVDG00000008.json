@@ -1,8 +1,39 @@
 {
   "ambiguity": [],
-  "blood_evidence": null,
+  "blood_evidence": {
+    "any_longitudinal_support": "no",
+    "any_negative_control_checked": "no",
+    "best_evidence_strength": "weak",
+    "flagged_fraction": 0.0,
+    "max_coverage_breadth": null,
+    "n_detections": 1,
+    "n_studies": 1,
+    "specimen_types": [
+      "plasma"
+    ]
+  },
   "cluster_siblings": [],
-  "detections": [],
+  "detections": [
+    {
+      "ambiguous_mapping_flag": "no",
+      "contamination_concern": "yes",
+      "detection_id": "UBVDD00000021",
+      "detection_method": "cobas Zika real-time PCR on the cobas 6800/8800; confirmed by an alternative NAT in duplicate",
+      "evidence_strength": "weak",
+      "genome_coverage_breadth": "",
+      "genome_id": "UBVDG00000008",
+      "longitudinal_support": "no",
+      "mean_depth": "",
+      "negative_control_checked": "unknown",
+      "negative_control_result": "unknown",
+      "notes": "Stanley et al. 2021, Transfusion 61(1):134-143. One Zika-reactive donation among 6,005 individually tested Thai plasma donations (0.017%, 95% CI 0.000-0.093), confirmed by an alternative NAT run in duplicate; anti-Zika IgM was non-reactive, consistent with early viraemia before seroconversion. Vietnam had no Zika-reactive donation. The assay is targeted NAT rather than sequencing, so sequencing_strategy is recorded as 'amplicon' for want of a closer term and no coverage or depth exists. The paper does not state that no-template controls were run for the prevalence testing, so the control fields stay 'unknown' and the detection is capped below strong.",
+      "sample_id": "",
+      "sequencing_strategy": "amplicon",
+      "source_id": "UBVDS00000004",
+      "specimen_type": "plasma",
+      "supporting_reads": ""
+    }
+  ],
   "host_predictions": [],
   "source": {
     "acquisition_date": "2026-12-03",
@@ -20,10 +51,10 @@
   },
   "summary": {
     "background_class": "not_background",
-    "blood_association_tier": "B0",
-    "blood_detections": 0,
-    "blood_evidence": "none_recorded",
-    "blood_studies": 0,
+    "blood_association_tier": "B4",
+    "blood_detections": 1,
+    "blood_evidence": "weak",
+    "blood_studies": 1,
     "cluster_id": "UBVDC00000008",
     "cluster_size": 1,
     "common_name": "Zika virus",
